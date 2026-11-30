@@ -103,11 +103,11 @@
     .mini-stat-card { border-radius: 10px; padding: 8px 10px; }
     .fuku3-card { background: #eff6ff; border: 1px solid #bfdbfe; }
     .umaren-card { background: #fefce8; border: 1px solid #fef08a; }
-    .msc-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; padding-bottom: 4px; border-bottom: 1px dashed rgba(0,0,0,0.1); }
-    .fuku3-card .msc-title { font-size: 11px; font-weight: 900; color: #1d4ed8; }
-    .umaren-card .msc-title { font-size: 11px; font-weight: 900; color: #854d0e; }
-    .msc-count { font-size: 10px; font-weight: 700; color: #64748b; }
-    .msc-body { display: flex; justify-content: space-between; align-items: center; font-size: 10.5px; }
+    .msc-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 2px 4px; flex-wrap: wrap; margin-bottom: 4px; padding-bottom: 4px; border-bottom: 1px dashed rgba(0,0,0,0.1); }
+    .fuku3-card .msc-title { font-size: 10px; font-weight: 900; color: #1d4ed8; }
+    .umaren-card .msc-title { font-size: 10px; font-weight: 900; color: #854d0e; }
+    .msc-count { font-size: 9.5px; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .msc-body { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 2px 6px; font-size: 10px; }
 
     /* Track Navigation Buttons */
     .track-nav-container { max-width: 600px; margin: 0 auto 12px; padding: 0 16px; }
@@ -173,12 +173,16 @@
     .horse-row { border-bottom: 1px solid #f1f5f9; }
     .horse-row:last-child { border-bottom: none; }
     .mark-cell { width: 34px; text-align: center; padding: 8px 0; }
-    .mark-badge { display: inline-block; width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 6px; font-size: 12px; font-weight: 900; color: #fff; }
+    .mark-badge { display: inline-block; min-width: 22px; padding: 0 3px; height: 22px; line-height: 22px; text-align: center; border-radius: 6px; font-size: 12px; font-weight: 900; color: #fff; }
+    .mark-badge.mark-wide { font-size: 9.5px; letter-spacing: -0.4px; }
     .mark-honmei { background: #ef4444; }
     .mark-taiko { background: #3b82f6; }
     .mark-tanana { background: #22c55e; }
     .mark-tokuchu { background: #f59e0b; }
     .mark-osae { background: #64748b; }
+    .mark-osae2 { background: #94a3b8; }
+    .mark-osae3 { background: #cbd5e1; color: #334155; }
+    .mark-chu { background: #a855f7; }
 
     .num-cell { width: 32px; text-align: center; padding: 8px 4px; }
     .waku-badge { display: inline-block; width: 22px; height: 22px; line-height: 20px; text-align: center; border-radius: 4px; font-size: 12px; font-weight: 900; }
@@ -206,6 +210,7 @@
     .kaime-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; margin-bottom: 12px; }
     .kaime-title { font-size: 12px; font-weight: 900; color: #1e3a8a; margin-bottom: 4px; }
     .kaime-strategy-desc { font-size: 11px; color: #475569; margin-bottom: 8px; line-height: 1.4; }
+    .kaime-tier { font-size: 10.5px; font-weight: 800; color: #1d4ed8; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 3px 8px; margin-bottom: 8px; display: inline-block; }
     .kaime-list { display: flex; flex-direction: column; gap: 6px; }
     .kaime-item { background: #fff; border: 1px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; display: flex; align-items: center; gap: 8px; }
     .kaime-highlight { border-color: #3b82f6; background: #eff6ff; }
@@ -213,17 +218,18 @@
     .k-type { font-weight: 900; font-size: 11px; padding: 2px 6px; border-radius: 4px; background: #e2e8f0; color: #1e293b; min-width: 44px; text-align: center; }
     .k-type-sanrenpuku { background: #2563eb; color: #fff; }
     .k-type-umaren { background: #d97706; color: #fff; }
-    .k-nums { font-weight: 700; color: #0f172a; flex: 1; }
+    .k-nums { font-weight: 700; color: #0f172a; flex: 1; min-width: 0; line-height: 1.5; }
+    .k-sub { display: block; font-size: 10.5px; font-weight: 800; color: #64748b; margin-top: 2px; }
 
     /* Result Box */
     .result-box { border-radius: 10px; padding: 12px; margin-top: 10px; }
     .result-waiting { background: #f1f5f9; border: 1px solid #cbd5e1; }
     .result-hit { background: #ecfdf5; border: 1px solid #a7f3d0; }
     .result-miss { background: #fef2f2; border: 1px solid #fecaca; }
-    .res-head { display: flex; justify-content: space-between; align-items: center; }
-    .res-badge-waiting { font-size: 11px; font-weight: 700; color: #475569; }
-    .res-badge-hit { font-size: 12px; font-weight: 900; color: #15803d; }
-    .res-badge-miss { font-size: 12px; font-weight: 900; color: #b91c1c; }
+    .res-head { display: flex; justify-content: space-between; align-items: center; gap: 4px 8px; flex-wrap: wrap; }
+    .res-badge-waiting { font-size: 11px; font-weight: 700; color: #475569; white-space: nowrap; }
+    .res-badge-hit { font-size: 12px; font-weight: 900; color: #15803d; white-space: nowrap; }
+    .res-badge-miss { font-size: 12px; font-weight: 900; color: #b91c1c; white-space: nowrap; }
     .res-profit { font-size: 12px; }
     .res-body { font-size: 11px; color: #166534; margin-top: 4px; font-weight: 700; }
     .res-breakdown { display: flex; gap: 6px; margin-top: 6px; }
@@ -327,7 +333,7 @@
     <div class="summary-title" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
       <div>
         <span>📊 本日のリアルタイム成績（全レース集計）</span>
-        <span style="font-size:11px; color:#64748b; font-weight:normal; margin-left:8px;">🔄 最終更新 17:30（30分毎自動更新）</span>
+        <span style="font-size:11px; color:#64748b; font-weight:normal; margin-left:8px;">🔄 最終更新 17:59（30分毎自動更新）</span>
       </div>
       <div style="display:flex; align-items:center; gap:8px;">
         <span style="font-size:11px; color:#2563eb; font-weight:700;">3連複＆馬連 2本立て</span>
@@ -336,23 +342,23 @@
     </div>
 
     <!-- 総合トータル -->
-    <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:4px;">🏆 総合（3連複500円＋馬連400円＝900円/R）</div>
+    <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:4px;">🏆 総合（荒れ度で 1R 800〜2,000円に調整）</div>
     <div class="summary-grid" style="margin-bottom:10px;">
       <div class="sum-item">
         <span class="sum-lbl">完了レース</span>
-        <span class="sum-val">24 / 35 R</span>
+        <span class="sum-val">27 / 35 R</span>
       </div>
       <div class="sum-item">
         <span class="sum-lbl">的中数</span>
-        <span class="sum-val">11 / 24 R</span>
+        <span class="sum-val">12 / 27 R</span>
       </div>
       <div class="sum-item">
         <span class="sum-lbl">的中率</span>
-        <span class="sum-val">45.8%</span>
+        <span class="sum-val">44.4%</span>
       </div>
       <div class="sum-item">
         <span class="sum-lbl">回収率</span>
-        <span class="sum-val">56.6%</span>
+        <span class="sum-val">52.1%</span>
       </div>
     </div>
 
@@ -361,25 +367,25 @@
       <!-- 3連複 -->
       <div class="mini-stat-card fuku3-card">
         <div class="msc-head">
-          <span class="msc-title">🎯 3連複（500円/R）</span>
-          <span class="msc-count">8勝 / 24R</span>
+          <span class="msc-title">🎯 3連複F（平均500円/R）</span>
+          <span class="msc-count">8勝 / 27R</span>
         </div>
         <div class="msc-body">
-          <div>的中率 <b>33.3%</b></div>
-          <div>回収率 <b style="color:#ef4444;">64.0%</b></div>
-          <div style="font-weight:900; color:#ef4444;">-4,320円</div>
+          <div>的中率 <b>29.6%</b></div>
+          <div>回収率 <b style="color:#ef4444;">56.9%</b></div>
+          <div style="font-weight:900; color:#ef4444;">-5,820円</div>
         </div>
       </div>
       <!-- 馬連 -->
       <div class="mini-stat-card umaren-card">
         <div class="msc-head">
-          <span class="msc-title">🐎 馬連流し（400円/R）</span>
-          <span class="msc-count">9勝 / 24R</span>
+          <span class="msc-title">🐎 馬連（平均400円/R）</span>
+          <span class="msc-count">10勝 / 27R</span>
         </div>
         <div class="msc-body">
-          <div>的中率 <b>37.5%</b></div>
-          <div>回収率 <b style="color:#ef4444;">47.3%</b></div>
-          <div style="font-weight:900; color:#ef4444;">-5,060円</div>
+          <div>的中率 <b>37.0%</b></div>
+          <div>回収率 <b style="color:#ef4444;">46.1%</b></div>
+          <div style="font-weight:900; color:#ef4444;">-5,820円</div>
         </div>
       </div>
     </div>
@@ -406,14 +412,14 @@
         <div style="font-size:12px; font-weight:900; min-width:0;">3連複 2-6-10 / 馬連 2-6 ダブル的中！</div>
         <div style="font-size:17px; font-weight:900; color:#fde047; white-space:nowrap;">3,210<span style="font-size:10px; margin-left:2px;">円</span></div>
       </div>
-      <div style="font-size:10px; opacity:0.85; margin-top:2px;">水沢競馬 回収率 72.6%（本日トータル回収率 56.6%）</div>
+      <div style="font-size:10px; opacity:0.85; margin-top:2px;">水沢競馬 回収率 70.4%（本日トータル回収率 52.1%）</div>
     </div>
 
     <!-- 通算サマリー4分割 -->
     <div style="margin-top:10px;">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
         <span style="font-size:11px; font-weight:900; color:#475569;">📈 通算成績（2026.11.09〜）</span>
-        <span style="font-size:10px; color:#10b981; font-weight:700;">直近2日回収率 72.8%</span>
+        <span style="font-size:10px; color:#10b981; font-weight:700;">直近2日回収率 70.4%</span>
       </div>
       <div class="summary-grid">
         <div class="sum-item">
@@ -915,27 +921,27 @@
       <div class="track-stats-card">
         <div class="track-stats-header">
           <span class="tsh-title">🐎 水沢競馬 本日の成績</span>
-          <span class="tsh-badge">全12R中 10R完了</span>
+          <span class="tsh-badge">全12R中 11R完了</span>
         </div>
         
         <!-- 総合 -->
-        <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:4px;">🏆 総合（3連複500円＋馬連400円＝900円/R）</div>
+        <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:4px;">🏆 総合（この会場の平均 900円/R）</div>
         <div class="track-stats-grid" style="margin-bottom:8px;">
           <div class="ts-item">
             <span class="ts-lbl">的中数</span>
-            <span class="ts-val">4 / 10 R</span>
+            <span class="ts-val">5 / 11 R</span>
           </div>
           <div class="ts-item">
             <span class="ts-lbl">的中率</span>
-            <span class="ts-val">40.0%</span>
+            <span class="ts-val">45.5%</span>
           </div>
           <div class="ts-item">
             <span class="ts-lbl">回収率</span>
-            <span class="ts-val">72.6%</span>
+            <span class="ts-val">70.4%</span>
           </div>
           <div class="ts-item">
             <span class="ts-lbl">会場収支</span>
-            <span class="ts-val" style="color:#ef4444;">-2,470円</span>
+            <span class="ts-val" style="color:#ef4444;">-2,930円</span>
           </div>
         </div>
 
@@ -943,24 +949,24 @@
         <div class="breakdown-cards-grid">
           <div class="mini-stat-card fuku3-card">
             <div class="msc-head">
-              <span class="msc-title">🎯 3連複（500円/R）</span>
-              <span class="msc-count">3勝 / 10R</span>
+              <span class="msc-title">🎯 3連複F（平均500円/R）</span>
+              <span class="msc-count">3勝 / 11R</span>
             </div>
             <div class="msc-body">
-              <div>的中率 <b>30.0%</b></div>
-              <div>回収率 <b style="color:#ef4444;">88.0%</b></div>
-              <div style="font-weight:900; color:#ef4444;">-600円</div>
+              <div>的中率 <b>27.3%</b></div>
+              <div>回収率 <b style="color:#ef4444;">80.0%</b></div>
+              <div style="font-weight:900; color:#ef4444;">-1,100円</div>
             </div>
           </div>
           <div class="mini-stat-card umaren-card">
             <div class="msc-head">
-              <span class="msc-title">🐎 馬連流し（400円/R）</span>
-              <span class="msc-count">4勝 / 10R</span>
+              <span class="msc-title">🐎 馬連（平均400円/R）</span>
+              <span class="msc-count">5勝 / 11R</span>
             </div>
             <div class="msc-body">
-              <div>的中率 <b>40.0%</b></div>
-              <div>回収率 <b style="color:#ef4444;">53.2%</b></div>
-              <div style="font-weight:900; color:#ef4444;">-1,870円</div>
+              <div>的中率 <b>45.5%</b></div>
+              <div>回収率 <b style="color:#ef4444;">58.4%</b></div>
+              <div style="font-weight:900; color:#ef4444;">-1,830円</div>
             </div>
           </div>
         </div>
@@ -1012,7 +1018,7 @@
         </button>
         <button class="race-pill " data-race="11" data-track="mizusawa">
           <span class="pill-num">11R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
+          <span class="pill-badge pill-badge-hit">的</span>
         </button>
         <button class="race-pill " data-race="12" data-track="mizusawa">
           <span class="pill-num">12R</span>
@@ -1104,8 +1110,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -1140,19 +1147,19 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">10</span></td>
-              <td class="t5-name">アロウカリア<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">アロウカリア<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">0:52.4</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-5" style="width:20px; height:20px; line-height:18px; font-size:12px;">5</span></td>
-              <td class="t5-name">イヌボウノシオカゼ<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">イヌボウノシオカゼ<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">9</span></td>
-              <td class="t5-name">クロノレガリス<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">クロノレガリス<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">5</td>
             </tr>
             <tr>
@@ -1261,8 +1268,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -1297,25 +1305,25 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">6</span></td>
-              <td class="t5-name">ホカミテダメ<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">ホカミテダメ<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">0:51.5</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">カリフィア<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">カリフィア<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">6</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">10</span></td>
-              <td class="t5-name">フリュート<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">フリュート<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">1/2</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">9</span></td>
-              <td class="t5-name">メイザーキック<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">メイザーキック<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">1</td>
             </tr>
             <tr>
@@ -1418,8 +1426,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -1453,7 +1462,7 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">マムティタイム<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">マムティタイム<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">1:23.8</td>
             </tr>
             <tr>
@@ -1465,13 +1474,13 @@
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">ミノホタテ<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">ミノホタテ<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">ハナ</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
-              <td class="t5-name">ドリタル<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">ドリタル<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1/2</td>
             </tr>
             <tr>
@@ -1574,8 +1583,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -1609,7 +1619,7 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">7</span></td>
-              <td class="t5-name">ロールスワン<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">ロールスワン<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:21.5</td>
             </tr>
             <tr>
@@ -1627,7 +1637,7 @@
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">ラカーリア<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">ラカーリア<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             <tr>
@@ -1730,8 +1740,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -1765,7 +1776,7 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-5" style="width:20px; height:20px; line-height:18px; font-size:12px;">5</span></td>
-              <td class="t5-name">フロムザムーン<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">フロムザムーン<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:21.5</td>
             </tr>
             <tr>
@@ -1783,13 +1794,13 @@
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">11</span></td>
-              <td class="t5-name">モーリア<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">モーリア<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">4</span></td>
-              <td class="t5-name">トモエナゲ<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">トモエナゲ<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">3/4</td>
             </tr>
             </tbody>
@@ -1886,8 +1897,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -1927,13 +1939,13 @@
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">11</span></td>
-              <td class="t5-name">サージェントペパー<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">サージェントペパー<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1.1/2</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">4</span></td>
-              <td class="t5-name">ティガーカッツェ<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">ティガーカッツェ<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             <tr>
@@ -2042,8 +2054,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -2078,13 +2091,13 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-5" style="width:20px; height:20px; line-height:18px; font-size:12px;">5</span></td>
-              <td class="t5-name">リュウノパイレーツ<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">リュウノパイレーツ<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">1:29.3</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">ジョーバローズ<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">ジョーバローズ<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             <tr>
@@ -2096,7 +2109,7 @@
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">12</span></td>
-              <td class="t5-name">ヴィクトールキック<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">ヴィクトールキック<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">2.1/2</td>
             </tr>
             <tr>
@@ -2199,8 +2212,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -2234,7 +2248,7 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">ビクトリーサイト<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">ビクトリーサイト<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">1:28.4</td>
             </tr>
             <tr>
@@ -2246,19 +2260,19 @@
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">モズゴールドメダル<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">モズゴールドメダル<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1.1/2</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
-              <td class="t5-name">ウワサノデコピン<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">ウワサノデコピン<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">2</td>
             </tr>
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">8</span></td>
-              <td class="t5-name">エターナルルビー<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">エターナルルビー<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             </tbody>
@@ -2355,8 +2369,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -2391,19 +2406,19 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">9</span></td>
-              <td class="t5-name">ラルルジェンヌ<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">ラルルジェンヌ<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:27.6</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">ヤッティライネン<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">ヤッティライネン<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">6</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">カラフルピーチ<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">カラフルピーチ<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">アタマ</td>
             </tr>
             <tr>
@@ -2415,7 +2430,7 @@
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">7</span></td>
-              <td class="t5-name">ガビーズデトワール<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">ガビーズデトワール<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">3/4</td>
             </tr>
             </tbody>
@@ -2512,8 +2527,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -2559,19 +2575,19 @@
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-5" style="width:20px; height:20px; line-height:18px; font-size:12px;">6</span></td>
-              <td class="t5-name">フォルナカリア<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">フォルナカリア<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">アタマ</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">インセプション<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">インセプション<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">2</td>
             </tr>
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">11</span></td>
-              <td class="t5-name">リコーアストラ<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">リコーアストラ<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">1.1/4</td>
             </tr>
             </tbody>
@@ -2618,7 +2634,7 @@
           <td class="num-cell"><span class="waku-badge waku-3">3</span></td>
           <td class="info-cell">
             <div class="h-name-row">
-              <div class="h-name">ブラックトルネード</div>
+              <div class="h-name">ブラックトルネード</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div class="h-desc">山本聡哉 騎乗。スピード指数95でメンバー最上位、1番人気1.9倍、連対実績はメンバー上位。軸として信頼感あり。指数上位が抜けており軸から組み立てたい。 4指標合議でも総合評価は最上位。 前走はB2で1着。鞍上は山本聡哉騎手。</div>
           </td>
@@ -2628,7 +2644,7 @@
           <td class="num-cell"><span class="waku-badge waku-8">11</span></td>
           <td class="info-cell">
             <div class="h-name-row">
-              <div class="h-name">アドマイヤアーデル</div>
+              <div class="h-name">アドマイヤアーデル</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div class="h-desc">山本政聡 騎乗。指数82でメンバー4位、2番人気4.8倍、連対実績はメンバー上位。逆転まで十分に狙える。</div>
           </td>
@@ -2648,7 +2664,7 @@
           <td class="num-cell"><span class="waku-badge waku-8">12</span></td>
           <td class="info-cell">
             <div class="h-name-row">
-              <div class="h-name">ミヤギシリウス</div>
+              <div class="h-name">ミヤギシリウス</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div class="h-desc">阿部英俊 騎乗。指数84でメンバー3位、3番人気9.6倍。指数は上位、連下での食い込み警戒。 総合評価は高く、押さえに加えたい。</div>
           </td>
@@ -2668,8 +2684,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -2684,11 +2701,64 @@
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
       
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>17:30</strong>（3連複500円＋馬連400円＝900円）</span>
-          </div>
+            <div class="result-box result-hit">
+              <div class="res-head">
+                <span class="res-badge-hit">🎯 馬連 的中！</span>
+                <span class="res-profit">収支 <strong>-460円</strong>（払戻 440円 / 900円投資）</span>
+              </div>
+              <div class="res-body">馬連 3-12 的中 (440円)</div>
+              <div class="res-breakdown">
+                <span class="res-mini-badge badge-miss-mini">3連複: 不的中 (-500円)</span>
+                <span class="res-mini-badge badge-hit-mini">馬連: 的中 (+440円 / 400円)</span>
+              </div>
+            </div>
+            
+        <div class="top5-box">
+          <div class="top5-title">🏁 確定着順（上位5着）</div>
+          <table class="top5-table">
+            <tbody>
+              
+            <tr>
+              <td class="t5-rank">1着</td>
+              <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
+              <td class="t5-name">ブラックトルネード<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-time">1:26.9</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">2着</td>
+              <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">12</span></td>
+              <td class="t5-name">ミヤギシリウス<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-time">7</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">3着</td>
+              <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
+              <td class="t5-name">エクササイズ</td>
+              <td class="t5-time">アタマ</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">4着</td>
+              <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">11</span></td>
+              <td class="t5-name">アドマイヤアーデル<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-time">1.3/4</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">5着</td>
+              <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">10</span></td>
+              <td class="t5-name">キングスペード</td>
+              <td class="t5-time">クビ</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <div class="payout-box">
+          <div class="payout-title">💰 確定払戻金</div>
+          <table class="payout-table">
+            <tbody>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">3</td><td class="pay-yen">100円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">3 / 12 / 1</td><td class="pay-yen">100円 / 140円 / 270円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 12</td><td class="pay-yen">440円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 12 / 1 - 3 / 1 - 12</td><td class="pay-yen">170円 / 270円 / 980円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">3 → 12</td><td class="pay-yen">390円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 3 - 12</td><td class="pay-yen">1,130円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">3 → 12 → 1</td><td class="pay-yen">2,470円</td></tr>
+            </tbody>
+          </table>
         </div>
     </div>
     
@@ -2772,8 +2842,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -2808,27 +2879,27 @@
       <div class="track-stats-card">
         <div class="track-stats-header">
           <span class="tsh-title">🦀 金沢競馬 本日の成績</span>
-          <span class="tsh-badge">全11R中 8R完了</span>
+          <span class="tsh-badge">全11R中 9R完了</span>
         </div>
         
         <!-- 総合 -->
-        <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:4px;">🏆 総合（3連複500円＋馬連400円＝900円/R）</div>
+        <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:4px;">🏆 総合（この会場の平均 900円/R）</div>
         <div class="track-stats-grid" style="margin-bottom:8px;">
           <div class="ts-item">
             <span class="ts-lbl">的中数</span>
-            <span class="ts-val">6 / 8 R</span>
+            <span class="ts-val">6 / 9 R</span>
           </div>
           <div class="ts-item">
             <span class="ts-lbl">的中率</span>
-            <span class="ts-val">75.0%</span>
+            <span class="ts-val">66.7%</span>
           </div>
           <div class="ts-item">
             <span class="ts-lbl">回収率</span>
-            <span class="ts-val">75.1%</span>
+            <span class="ts-val">66.8%</span>
           </div>
           <div class="ts-item">
             <span class="ts-lbl">会場収支</span>
-            <span class="ts-val" style="color:#ef4444;">-1,790円</span>
+            <span class="ts-val" style="color:#ef4444;">-2,690円</span>
           </div>
         </div>
 
@@ -2836,24 +2907,24 @@
         <div class="breakdown-cards-grid">
           <div class="mini-stat-card fuku3-card">
             <div class="msc-head">
-              <span class="msc-title">🎯 3連複（500円/R）</span>
-              <span class="msc-count">5勝 / 8R</span>
+              <span class="msc-title">🎯 3連複F（平均500円/R）</span>
+              <span class="msc-count">5勝 / 9R</span>
             </div>
             <div class="msc-body">
-              <div>的中率 <b>62.5%</b></div>
-              <div>回収率 <b style="color:#ef4444;">82.0%</b></div>
-              <div style="font-weight:900; color:#ef4444;">-720円</div>
+              <div>的中率 <b>55.6%</b></div>
+              <div>回収率 <b style="color:#ef4444;">72.9%</b></div>
+              <div style="font-weight:900; color:#ef4444;">-1,220円</div>
             </div>
           </div>
           <div class="mini-stat-card umaren-card">
             <div class="msc-head">
-              <span class="msc-title">🐎 馬連流し（400円/R）</span>
-              <span class="msc-count">4勝 / 8R</span>
+              <span class="msc-title">🐎 馬連（平均400円/R）</span>
+              <span class="msc-count">4勝 / 9R</span>
             </div>
             <div class="msc-body">
-              <div>的中率 <b>50.0%</b></div>
-              <div>回収率 <b style="color:#ef4444;">66.6%</b></div>
-              <div style="font-weight:900; color:#ef4444;">-1,070円</div>
+              <div>的中率 <b>44.4%</b></div>
+              <div>回収率 <b style="color:#ef4444;">59.2%</b></div>
+              <div style="font-weight:900; color:#ef4444;">-1,470円</div>
             </div>
           </div>
         </div>
@@ -2897,7 +2968,7 @@
         </button>
         <button class="race-pill " data-race="9" data-track="kanazawa">
           <span class="pill-num">9R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
+          <span class="pill-badge pill-badge-miss">✕</span>
         </button>
         <button class="race-pill " data-race="10" data-track="kanazawa">
           <span class="pill-num">10R</span>
@@ -2993,8 +3064,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -3029,25 +3101,25 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">10</span></td>
-              <td class="t5-name">ハンターワディー<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">ハンターワディー<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:32.6</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">4</span></td>
-              <td class="t5-name">グスタフ<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">グスタフ<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">1.1/2</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">シャドウマッドネス<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">シャドウマッドネス<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">4</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">ダイバーシティ<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">ダイバーシティ<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">1/2</td>
             </tr>
             <tr>
@@ -3150,8 +3222,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -3186,31 +3259,31 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">4</span></td>
-              <td class="t5-name">オニギリ<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">オニギリ<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">1:39.5</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">8</span></td>
-              <td class="t5-name">バーニングフレーム<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">バーニングフレーム<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">3</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
-              <td class="t5-name">エムティラヴ<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">エムティラヴ<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">3</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">オーシャンドリーム<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">オーシャンドリーム<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">1.1/2</td>
             </tr>
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">6</span></td>
-              <td class="t5-name">メイショウロッキー<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">メイショウロッキー<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">3/4</td>
             </tr>
             </tbody>
@@ -3307,8 +3380,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -3343,25 +3417,25 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-5" style="width:20px; height:20px; line-height:18px; font-size:12px;">5</span></td>
-              <td class="t5-name">サバイバルトゥルー<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">サバイバルトゥルー<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:39.6</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">7</span></td>
-              <td class="t5-name">アベニンマリア<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">アベニンマリア<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">1/2</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">4</span></td>
-              <td class="t5-name">バーストオブカラー<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">バーストオブカラー<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">4</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">8</span></td>
-              <td class="t5-name">ゴーゴーパワー<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">ゴーゴーパワー<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">2.1/2</td>
             </tr>
             <tr>
@@ -3464,8 +3538,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -3500,25 +3575,25 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">ダイユウアドバンス<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">ダイユウアドバンス<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">1:31.8</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
-              <td class="t5-name">ドゥフトブリューテ<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">ドゥフトブリューテ<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">2</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">6</span></td>
-              <td class="t5-name">エターナルホープ<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">エターナルホープ<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">2</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">4</span></td>
-              <td class="t5-name">マイネルクロンヌ<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">マイネルクロンヌ<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">1</td>
             </tr>
             <tr>
@@ -3621,8 +3696,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -3657,31 +3733,31 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">4</span></td>
-              <td class="t5-name">グリプトグラフィ<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">グリプトグラフィ<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:31.6</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">6</span></td>
-              <td class="t5-name">エイシンクエーサー<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">エイシンクエーサー<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">8</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">クイーンオブロード<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">クイーンオブロード<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">2.1/2</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">フミマーズ<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">フミマーズ<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">1.1/2</td>
             </tr>
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-5" style="width:20px; height:20px; line-height:18px; font-size:12px;">5</span></td>
-              <td class="t5-name">ボルサリーノ<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">ボルサリーノ<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">1</td>
             </tr>
             </tbody>
@@ -3778,8 +3854,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -3813,7 +3890,7 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
-              <td class="t5-name">フェリーニ<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">フェリーニ<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:37.5</td>
             </tr>
             <tr>
@@ -3825,7 +3902,7 @@
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">パープライト<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">パープライト<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">1.1/2</td>
             </tr>
             <tr>
@@ -3934,8 +4011,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -3975,13 +4053,13 @@
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">8</span></td>
-              <td class="t5-name">ラシェンテ<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">ラシェンテ<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">マードラド<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">マードラド<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">1/2</td>
             </tr>
             <tr>
@@ -3993,7 +4071,7 @@
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
-              <td class="t5-name">シルヴァバローズ<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">シルヴァバローズ<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">3/4</td>
             </tr>
             </tbody>
@@ -4090,8 +4168,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -4126,13 +4205,13 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">9</span></td>
-              <td class="t5-name">ワイドシャッフエン<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">ワイドシャッフエン<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:31.2</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">7</span></td>
-              <td class="t5-name">メイショウオオミネ<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">メイショウオオミネ<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">4</td>
             </tr>
             <tr>
@@ -4144,13 +4223,13 @@
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">ネムレスクイーン<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">ネムレスクイーン<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">2</td>
             </tr>
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
-              <td class="t5-name">アドバンスドリーム<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">アドバンスドリーム<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">1</td>
             </tr>
             </tbody>
@@ -4197,7 +4276,7 @@
           <td class="num-cell"><span class="waku-badge waku-4">4</span></td>
           <td class="info-cell">
             <div class="h-name-row">
-              <div class="h-name">キタノダイヤ</div>
+              <div class="h-name">キタノダイヤ</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div class="h-desc">青柳正義 騎乗。指数88でメンバー2位（トップと1差）、7番人気25.5倍、連対実績はメンバー上位。軸として信頼感あり。 4指標合議でも総合評価は最上位。 前4走は1-0-0-3。青柳正義騎手に変更。</div>
           </td>
@@ -4207,7 +4286,7 @@
           <td class="num-cell"><span class="waku-badge waku-6">7</span></td>
           <td class="info-cell">
             <div class="h-name-row">
-              <div class="h-name">ロット</div>
+              <div class="h-name">ロット</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div class="h-desc">吉原寛人 騎乗。スピード指数89でメンバー最上位、1番人気1.6倍、連対実績はメンバー上位。逆転まで十分に狙える。 前2走は1-1-0-0と好成績。吉原寛人騎手に変更。</div>
           </td>
@@ -4217,7 +4296,7 @@
           <td class="num-cell"><span class="waku-badge waku-1">1</span></td>
           <td class="info-cell">
             <div class="h-name-row">
-              <div class="h-name">ルミナスフラックス</div>
+              <div class="h-name">ルミナスフラックス</div><span class="rank-badge rank-sub">5着</span>
             </div>
             <div class="h-desc">中島龍也 騎乗。指数88でメンバー2位（トップと1差）、2番人気3.8倍、連対実績はメンバー上位。相手なりに崩れにくく、3連複の相手軸。 総合評価は高く、押さえに加えたい。 前2走は1-0-1-0と安定した成績。中島龍也騎手に変更。</div>
           </td>
@@ -4247,8 +4326,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -4263,11 +4343,63 @@
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
       
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>17:25</strong>（3連複500円＋馬連400円＝900円）</span>
-          </div>
+            <div class="result-box result-miss">
+              <div class="res-head">
+                <span class="res-badge-miss">✕ 不的中</span>
+                <span class="res-profit">収支 <strong>-900円</strong>（900円投資）</span>
+              </div>
+              <div class="res-breakdown">
+                <span class="res-mini-badge badge-miss-mini">3連複: 不的中 (-500円)</span>
+                <span class="res-mini-badge badge-miss-mini">馬連: 不的中 (-400円)</span>
+              </div>
+            </div>
+            
+        <div class="top5-box">
+          <div class="top5-title">🏁 確定着順（上位5着）</div>
+          <table class="top5-table">
+            <tbody>
+              
+            <tr>
+              <td class="t5-rank">1着</td>
+              <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">9</span></td>
+              <td class="t5-name">ミヅルーラー</td>
+              <td class="t5-time">1:30.4</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">2着</td>
+              <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">7</span></td>
+              <td class="t5-name">ロット<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-time">アタマ</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">3着</td>
+              <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">8</span></td>
+              <td class="t5-name">ピカピカピロコ</td>
+              <td class="t5-time">2.1/2</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">4着</td>
+              <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">4</span></td>
+              <td class="t5-name">キタノダイヤ<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-time">1.1/2</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">5着</td>
+              <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
+              <td class="t5-name">ルミナスフラックス<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-time">2.1/2</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <div class="payout-box">
+          <div class="payout-title">💰 確定払戻金</div>
+          <table class="payout-table">
+            <tbody>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">9</td><td class="pay-yen">950円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">9 / 7 / 8</td><td class="pay-yen">180円 / 110円 / 170円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 9</td><td class="pay-yen">670円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 9 / 8 - 9 / 7 - 8</td><td class="pay-yen">300円 / 550円 / 320円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">9 → 7</td><td class="pay-yen">2,060円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">7 - 8 - 9</td><td class="pay-yen">900円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">9 → 7 → 8</td><td class="pay-yen">6,120円</td></tr>
+            </tbody>
+          </table>
         </div>
     </div>
     
@@ -4351,8 +4483,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -4455,8 +4588,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -4491,27 +4625,27 @@
       <div class="track-stats-card">
         <div class="track-stats-header">
           <span class="tsh-title">🏙️ 大井競馬 本日の成績</span>
-          <span class="tsh-badge">全12R中 6R完了</span>
+          <span class="tsh-badge">全12R中 7R完了</span>
         </div>
         
         <!-- 総合 -->
-        <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:4px;">🏆 総合（3連複500円＋馬連400円＝900円/R）</div>
+        <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:4px;">🏆 総合（この会場の平均 900円/R）</div>
         <div class="track-stats-grid" style="margin-bottom:8px;">
           <div class="ts-item">
             <span class="ts-lbl">的中数</span>
-            <span class="ts-val">1 / 6 R</span>
+            <span class="ts-val">1 / 7 R</span>
           </div>
           <div class="ts-item">
             <span class="ts-lbl">的中率</span>
-            <span class="ts-val">16.7%</span>
+            <span class="ts-val">14.3%</span>
           </div>
           <div class="ts-item">
             <span class="ts-lbl">回収率</span>
-            <span class="ts-val">5.2%</span>
+            <span class="ts-val">4.4%</span>
           </div>
           <div class="ts-item">
             <span class="ts-lbl">会場収支</span>
-            <span class="ts-val" style="color:#ef4444;">-5,120円</span>
+            <span class="ts-val" style="color:#ef4444;">-6,020円</span>
           </div>
         </div>
 
@@ -4519,24 +4653,24 @@
         <div class="breakdown-cards-grid">
           <div class="mini-stat-card fuku3-card">
             <div class="msc-head">
-              <span class="msc-title">🎯 3連複（500円/R）</span>
-              <span class="msc-count">0勝 / 6R</span>
+              <span class="msc-title">🎯 3連複F（平均500円/R）</span>
+              <span class="msc-count">0勝 / 7R</span>
             </div>
             <div class="msc-body">
               <div>的中率 <b>0.0%</b></div>
               <div>回収率 <b style="color:#ef4444;">0.0%</b></div>
-              <div style="font-weight:900; color:#ef4444;">-3,000円</div>
+              <div style="font-weight:900; color:#ef4444;">-3,500円</div>
             </div>
           </div>
           <div class="mini-stat-card umaren-card">
             <div class="msc-head">
-              <span class="msc-title">🐎 馬連流し（400円/R）</span>
-              <span class="msc-count">1勝 / 6R</span>
+              <span class="msc-title">🐎 馬連（平均400円/R）</span>
+              <span class="msc-count">1勝 / 7R</span>
             </div>
             <div class="msc-body">
-              <div>的中率 <b>16.7%</b></div>
-              <div>回収率 <b style="color:#ef4444;">11.7%</b></div>
-              <div style="font-weight:900; color:#ef4444;">-2,120円</div>
+              <div>的中率 <b>14.3%</b></div>
+              <div>回収率 <b style="color:#ef4444;">10.0%</b></div>
+              <div style="font-weight:900; color:#ef4444;">-2,520円</div>
             </div>
           </div>
         </div>
@@ -4572,7 +4706,7 @@
         </button>
         <button class="race-pill " data-race="7" data-track="oi">
           <span class="pill-num">7R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
+          <span class="pill-badge pill-badge-miss">✕</span>
         </button>
         <button class="race-pill " data-race="8" data-track="oi">
           <span class="pill-num">8R</span>
@@ -4680,8 +4814,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -4715,13 +4850,13 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-5" style="width:20px; height:20px; line-height:18px; font-size:12px;">8</span></td>
-              <td class="t5-name">ヘニーアイリス<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">ヘニーアイリス<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">1:15.4</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">11</span></td>
-              <td class="t5-name">シューキング<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">シューキング<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">1.1/4</td>
             </tr>
             <tr>
@@ -4836,8 +4971,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -4871,7 +5007,7 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">8</span></td>
-              <td class="t5-name">カリスマリネア<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">カリスマリネア<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:29.9</td>
             </tr>
             <tr>
@@ -4883,13 +5019,13 @@
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">ビッグモンスター<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">ビッグモンスター<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             <tr>
               <td class="t5-rank">4着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">オレヲヨンデイル<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">オレヲヨンデイル<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">5</td>
             </tr>
             <tr>
@@ -4992,8 +5128,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -5027,7 +5164,7 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">12</span></td>
-              <td class="t5-name">ジャスミンドリーム<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">ジャスミンドリーム<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">1:16.5</td>
             </tr>
             <tr>
@@ -5039,7 +5176,7 @@
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">8</span></td>
-              <td class="t5-name">サウンドフェアリー<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">サウンドフェアリー<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">1.1/4</td>
             </tr>
             <tr>
@@ -5051,7 +5188,7 @@
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">10</span></td>
-              <td class="t5-name">カガヤキナナ<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">カガヤキナナ<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             </tbody>
@@ -5148,8 +5285,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -5183,19 +5321,19 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
-              <td class="t5-name">ニシノロッドマン<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">ニシノロッドマン<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">1:45.0</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">5</span></td>
-              <td class="t5-name">ココミサイル<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">ココミサイル<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">2</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-7" style="width:20px; height:20px; line-height:18px; font-size:12px;">12</span></td>
-              <td class="t5-name">サンタピア<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">サンタピア<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">3/4</td>
             </tr>
             <tr>
@@ -5304,8 +5442,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -5345,13 +5484,13 @@
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-8" style="width:20px; height:20px; line-height:18px; font-size:12px;">13</span></td>
-              <td class="t5-name">グランドターギー<span class="mark-badge mark-tokuchu" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-name">グランドターギー<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
               <td class="t5-time">ハナ</td>
             </tr>
             <tr>
               <td class="t5-rank">3着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">メイクイット<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">メイクイット<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">クビ</td>
             </tr>
             <tr>
@@ -5363,7 +5502,7 @@
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-5" style="width:20px; height:20px; line-height:18px; font-size:12px;">7</span></td>
-              <td class="t5-name">トネタロウ<span class="mark-badge mark-tanana" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
+              <td class="t5-name">トネタロウ<span class="mark-badge mark-tanana" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">▲</span></td>
               <td class="t5-time">1</td>
             </tr>
             </tbody>
@@ -5460,8 +5599,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -5496,13 +5636,13 @@
             <tr>
               <td class="t5-rank">1着</td>
               <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
-              <td class="t5-name">クリムゾンバースト<span class="mark-badge mark-honmei" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-name">クリムゾンバースト<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
               <td class="t5-time">1:15.5</td>
             </tr>
             <tr>
               <td class="t5-rank">2着</td>
               <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
-              <td class="t5-name">リオマダムレッド<span class="mark-badge mark-taiko" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-name">リオマダムレッド<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
               <td class="t5-time">3/4</td>
             </tr>
             <tr>
@@ -5520,7 +5660,7 @@
             <tr>
               <td class="t5-rank">5着</td>
               <td class="t5-num"><span class="waku-badge waku-6" style="width:20px; height:20px; line-height:18px; font-size:12px;">8</span></td>
-              <td class="t5-name">ゴールデンルチル<span class="mark-badge mark-osae" style="font-size:10px; width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
+              <td class="t5-name">ゴールデンルチル<span class="mark-badge mark-osae" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">△</span></td>
               <td class="t5-time">4</td>
             </tr>
             </tbody>
@@ -5567,7 +5707,7 @@
           <td class="num-cell"><span class="waku-badge waku-1">1</span></td>
           <td class="info-cell">
             <div class="h-name-row">
-              <div class="h-name">ライルアケカイ</div>
+              <div class="h-name">ライルアケカイ</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div class="h-desc">矢野貴之 騎乗。指数95、3番人気5.3倍、連対実績はメンバー上位。軸として信頼感あり。 前走はB1,B3で1着。矢野貴之 騎手に変更。</div>
           </td>
@@ -5577,7 +5717,7 @@
           <td class="num-cell"><span class="waku-badge waku-2">2</span></td>
           <td class="info-cell">
             <div class="h-name-row">
-              <div class="h-name">モナミ</div>
+              <div class="h-name">モナミ</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div class="h-desc">本橋孝太 騎乗。指数97でメンバー3位、1番人気3.7倍、連対実績はメンバー上位。逆転まで十分に狙える。 前5走は 2-0-2-1 。鞍上は 本橋孝太 騎手。</div>
           </td>
@@ -5597,7 +5737,7 @@
           <td class="num-cell"><span class="waku-badge waku-4">5</span></td>
           <td class="info-cell">
             <div class="h-name-row">
-              <div class="h-name">ジューンバタフライ</div>
+              <div class="h-name">ジューンバタフライ</div><span class="rank-badge rank-sub">5着</span>
             </div>
             <div class="h-desc">中村尚平 騎乗。スピード指数98でメンバー最上位タイ、9番人気20.0倍、連対実績はメンバー上位。指数は上位、連下での食い込み警戒。指数拮抗の混戦だけに押さえは厚めに。</div>
           </td>
@@ -5617,8 +5757,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -5633,11 +5774,63 @@
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
       
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>17:35</strong>（3連複500円＋馬連400円＝900円）</span>
-          </div>
+            <div class="result-box result-miss">
+              <div class="res-head">
+                <span class="res-badge-miss">✕ 不的中</span>
+                <span class="res-profit">収支 <strong>-900円</strong>（900円投資）</span>
+              </div>
+              <div class="res-breakdown">
+                <span class="res-mini-badge badge-miss-mini">3連複: 不的中 (-500円)</span>
+                <span class="res-mini-badge badge-miss-mini">馬連: 不的中 (-400円)</span>
+              </div>
+            </div>
+            
+        <div class="top5-box">
+          <div class="top5-title">🏁 確定着順（上位5着）</div>
+          <table class="top5-table">
+            <tbody>
+              
+            <tr>
+              <td class="t5-rank">1着</td>
+              <td class="t5-num"><span class="waku-badge waku-1" style="width:20px; height:20px; line-height:18px; font-size:12px;">1</span></td>
+              <td class="t5-name">ライルアケカイ<span class="mark-badge mark-honmei" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">◎</span></td>
+              <td class="t5-time">1:43.0</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">2着</td>
+              <td class="t5-num"><span class="waku-badge waku-5" style="width:20px; height:20px; line-height:18px; font-size:12px;">7</span></td>
+              <td class="t5-name">ヒンナ</td>
+              <td class="t5-time">2.1/2</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">3着</td>
+              <td class="t5-num"><span class="waku-badge waku-2" style="width:20px; height:20px; line-height:18px; font-size:12px;">2</span></td>
+              <td class="t5-name">モナミ<span class="mark-badge mark-taiko" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">○</span></td>
+              <td class="t5-time">1.1/2</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">4着</td>
+              <td class="t5-num"><span class="waku-badge waku-3" style="width:20px; height:20px; line-height:18px; font-size:12px;">3</span></td>
+              <td class="t5-name">スズノハマヤ</td>
+              <td class="t5-time">1</td>
+            </tr>
+            <tr>
+              <td class="t5-rank">5着</td>
+              <td class="t5-num"><span class="waku-badge waku-4" style="width:20px; height:20px; line-height:18px; font-size:12px;">5</span></td>
+              <td class="t5-name">ジューンバタフライ<span class="mark-badge mark-tokuchu" style="font-size:9.5px; min-width:18px; height:18px; line-height:18px; margin-left:6px; vertical-align:middle;">☆</span></td>
+              <td class="t5-time">3/4</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <div class="payout-box">
+          <div class="payout-title">💰 確定払戻金</div>
+          <table class="payout-table">
+            <tbody>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">200円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 7 / 2</td><td class="pay-yen">130円 / 280円 / 180円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 7</td><td class="pay-yen">1,310円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 7 / 1 - 2 / 2 - 7</td><td class="pay-yen">600円 / 310円 / 640円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 7</td><td class="pay-yen">2,000円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 2 - 7</td><td class="pay-yen">1,740円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 7 → 2</td><td class="pay-yen">7,810円</td></tr>
+            </tbody>
+          </table>
         </div>
     </div>
     
@@ -5721,8 +5914,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -5825,8 +6019,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -5929,8 +6124,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 大波乱警戒。指数注目☆の激走に期待し、高合成オッズ・高回収率を狙うフォーメーション＆流し。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 大波乱警戒。印を活かして相手を広く拾う。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -6033,8 +6229,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 堅実決着想定。点数を厳選してトリガミを回避、合成オッズを確保する厳選買い目。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 堅実決着。点数を絞ってガミを防ぐ。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>
@@ -6137,8 +6334,9 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連流し）</div>
-        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。3連複5点＋馬連4点で合成オッズと的中率のバランスを重視。</div>
+        <div class="kaime-title">🎯 推奨買い目（3連複フォーメーション ＆ 馬連）</div>
+        <div class="kaime-strategy-desc">💡 軸堅実・相手混戦。印の相手まで広げて的中率を確保。</div>
+        <div class="kaime-tier">投資 計900円</div>
         <div class="kaime-list">
           <div class="kaime-item kaime-highlight">
             <span class="k-type k-type-sanrenpuku">3連複</span>

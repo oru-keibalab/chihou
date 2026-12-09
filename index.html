@@ -236,7 +236,7 @@
     .payout-table tr { border-bottom: 1px solid #f1f5f9; }
     .payout-table tr:last-child { border-bottom: none; }
     .pay-lbl { width: 44px; text-align: left; font-weight: 700; color: #64748b; padding: 4px 0; }
-    .pay-num { font-weight: 700; color: #0f172a; padding: 4px 6px; word-break: break-all; }
+    .pay-num { font-weight: 700; color: #0f172a; padding: 4px 6px; word-break: normal; overflow-wrap: break-word; }
     .pay-yen { text-align: right; font-weight: 900; color: #047857; padding: 4px 0; white-space: nowrap; }
     .pay-row-umaren { background: #fefce8; }
     .pay-row-umaren .pay-lbl { color: #854d0e; }
@@ -335,7 +335,7 @@
     <div class="summary-title" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
       <div>
         <span>📊 本日の印の成績（全レース集計）</span>
-        <span style="font-size:11px; color:#64748b; font-weight:normal; margin-left:8px;">🔄 最終更新 21:22（30分毎自動更新）</span>
+        <span style="font-size:11px; color:#64748b; font-weight:normal; margin-left:8px;">🔄 最終更新 21:25（30分毎自動更新）</span>
       </div>
       <div style="display:flex; align-items:center; gap:8px;">
         <button onclick="location.reload(true)" style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:6px; padding:2px 8px; font-size:11px; cursor:pointer; color:#334155;">🔄 更新</button>
@@ -660,7 +660,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">11</td><td class="pay-yen">160円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">11 / 10 / 7</td><td class="pay-yen">130円 / 180円 / 720円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">10 - 11</td><td class="pay-yen">820円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">10 - 11 / 7 - 11 / 7 - 10</td><td class="pay-yen">360円 / 930円 / 3,150円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">11 → 10</td><td class="pay-yen">1,120円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">7 - 10 - 11</td><td class="pay-yen">5,190円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">11 → 10 → 7</td><td class="pay-yen">11,890円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">11</td><td class="pay-yen">160円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">11 / 10 / 7</td><td class="pay-yen">130円 / 180円 / 720円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">10 - 11</td><td class="pay-yen">820円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">10 - 11 / 7 - 11 / 7 - 10</td><td class="pay-yen">360円 / 930円 / 3,150円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">11 → 10</td><td class="pay-yen">1,120円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">7 - 10 - 11</td><td class="pay-yen">5,190円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">11 → 10 → 7</td><td class="pay-yen">11,890円</td></tr>
             </tbody>
           </table>
         </div>
@@ -806,7 +806,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">370円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 7 / 5</td><td class="pay-yen">180円 / 470円 / 1,170円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 10</td><td class="pay-yen">7,860円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 10 / 5 - 10 / 5 - 7</td><td class="pay-yen">2,020円 / 1,920円 / 10,680円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 7</td><td class="pay-yen">8,070円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 7 - 10</td><td class="pay-yen">40,470円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 7 → 5</td><td class="pay-yen">173,070円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">370円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 7 / 5</td><td class="pay-yen">180円 / 470円 / 1,170円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 10</td><td class="pay-yen">7,860円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 10 / 5 - 10 / 5 - 7</td><td class="pay-yen">2,020円 / 1,920円 / 10,680円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 7</td><td class="pay-yen">8,070円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 7 - 10</td><td class="pay-yen">40,470円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 7 → 5</td><td class="pay-yen">173,070円</td></tr>
             </tbody>
           </table>
         </div>
@@ -962,7 +962,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">100円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 2</td><td class="pay-yen">100円 / 1,030円 / 300円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">2,820円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 2 - 5 / 2 - 3</td><td class="pay-yen">1,270円 / 520円 / 8,660円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">3,520円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 3 - 5</td><td class="pay-yen">7,740円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 2</td><td class="pay-yen">20,380円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">100円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 2</td><td class="pay-yen">100円 / 1,030円 / 300円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">2,820円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 2 - 5 / 2 - 3</td><td class="pay-yen">1,270円 / 520円 / 8,660円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">3,520円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 3 - 5</td><td class="pay-yen">7,740円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 2</td><td class="pay-yen">20,380円</td></tr>
             </tbody>
           </table>
         </div>
@@ -1118,7 +1118,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">210円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 3 / 7</td><td class="pay-yen">110円 / 130円 / 190円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 3</td><td class="pay-yen">300円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 3 / 1 - 7 / 3 - 7</td><td class="pay-yen">170円 / 410円 / 430円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 3</td><td class="pay-yen">510円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 3 - 7</td><td class="pay-yen">1,140円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 3 → 7</td><td class="pay-yen">3,130円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">210円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 3 / 7</td><td class="pay-yen">110円 / 130円 / 190円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 3</td><td class="pay-yen">300円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 3 / 1 - 7 / 3 - 7</td><td class="pay-yen">170円 / 410円 / 430円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 3</td><td class="pay-yen">510円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 3 - 7</td><td class="pay-yen">1,140円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 3 → 7</td><td class="pay-yen">3,130円</td></tr>
             </tbody>
           </table>
         </div>
@@ -1264,7 +1264,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">910円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 9 / 4</td><td class="pay-yen">260円 / 140円 / 460円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 9</td><td class="pay-yen">740円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 9 / 4 - 5 / 4 - 9</td><td class="pay-yen">440円 / 1,960円 / 710円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 9</td><td class="pay-yen">2,960円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 5 - 9</td><td class="pay-yen">3,100円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 9 → 4</td><td class="pay-yen">27,280円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">910円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 9 / 4</td><td class="pay-yen">260円 / 140円 / 460円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 9</td><td class="pay-yen">740円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 9 / 4 - 5 / 4 - 9</td><td class="pay-yen">440円 / 1,960円 / 710円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 9</td><td class="pay-yen">2,960円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 5 - 9</td><td class="pay-yen">3,100円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 9 → 4</td><td class="pay-yen">27,280円</td></tr>
             </tbody>
           </table>
         </div>
@@ -1410,7 +1410,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">440円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 5 / 2</td><td class="pay-yen">180円 / 230円 / 110円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 5</td><td class="pay-yen">4,790円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 5 / 1 - 2 / 2 - 5</td><td class="pay-yen">1,170円 / 300円 / 300円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 5</td><td class="pay-yen">9,610円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 2 - 5</td><td class="pay-yen">1,920円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 5 → 2</td><td class="pay-yen">21,570円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">440円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 5 / 2</td><td class="pay-yen">180円 / 230円 / 110円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 5</td><td class="pay-yen">4,790円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 5 / 1 - 2 / 2 - 5</td><td class="pay-yen">1,170円 / 300円 / 300円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 5</td><td class="pay-yen">9,610円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 2 - 5</td><td class="pay-yen">1,920円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 5 → 2</td><td class="pay-yen">21,570円</td></tr>
             </tbody>
           </table>
         </div>
@@ -1566,7 +1566,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">220円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 1 / 12</td><td class="pay-yen">120円 / 820円 / 1,940円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 6</td><td class="pay-yen">3,130円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 6 / 6 - 12 / 1 - 12</td><td class="pay-yen">850円 / 3,700円 / 34,310円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 1</td><td class="pay-yen">5,970円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 6 - 12</td><td class="pay-yen">81,500円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 1 → 12</td><td class="pay-yen">131,750円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">220円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 1 / 12</td><td class="pay-yen">120円 / 820円 / 1,940円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 6</td><td class="pay-yen">3,130円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 6 / 6 - 12 / 1 - 12</td><td class="pay-yen">850円 / 3,700円 / 34,310円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 1</td><td class="pay-yen">5,970円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 6 - 12</td><td class="pay-yen">81,500円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 1 → 12</td><td class="pay-yen">131,750円</td></tr>
             </tbody>
           </table>
         </div>
@@ -1722,7 +1722,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">870円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 9</td><td class="pay-yen">170円 / 180円 / 100円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">2,730円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 5 - 9 / 3 - 9</td><td class="pay-yen">650円 / 190円 / 290円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">6,990円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 5 - 9</td><td class="pay-yen">950円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 9</td><td class="pay-yen">11,860円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">870円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 9</td><td class="pay-yen">170円 / 180円 / 100円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">2,730円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 5 - 9 / 3 - 9</td><td class="pay-yen">650円 / 190円 / 290円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">6,990円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 5 - 9</td><td class="pay-yen">950円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 9</td><td class="pay-yen">11,860円</td></tr>
             </tbody>
           </table>
         </div>
@@ -1878,7 +1878,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">170円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 7 / 8</td><td class="pay-yen">130円 / 230円 / 280円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 7</td><td class="pay-yen">970円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 7 / 1 - 8 / 7 - 8</td><td class="pay-yen">540円 / 900円 / 3,250円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 7</td><td class="pay-yen">1,420円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 7 - 8</td><td class="pay-yen">5,930円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 7 → 8</td><td class="pay-yen">15,810円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">170円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 7 / 8</td><td class="pay-yen">130円 / 230円 / 280円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 7</td><td class="pay-yen">970円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 7 / 1 - 8 / 7 - 8</td><td class="pay-yen">540円 / 900円 / 3,250円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 7</td><td class="pay-yen">1,420円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 7 - 8</td><td class="pay-yen">5,930円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 7 → 8</td><td class="pay-yen">15,810円</td></tr>
             </tbody>
           </table>
         </div>
@@ -2034,7 +2034,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">8</td><td class="pay-yen">1,340円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">8 / 3 / 6</td><td class="pay-yen">200円 / 170円 / 220円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 8</td><td class="pay-yen">2,220円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 8 / 6 - 8 / 3 - 6</td><td class="pay-yen">650円 / 900円 / 460円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">8 → 3</td><td class="pay-yen">8,870円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 6 - 8</td><td class="pay-yen">3,840円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">8 → 3 → 6</td><td class="pay-yen">42,350円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">8</td><td class="pay-yen">1,340円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">8 / 3 / 6</td><td class="pay-yen">200円 / 170円 / 220円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 8</td><td class="pay-yen">2,220円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 8 / 6 - 8 / 3 - 6</td><td class="pay-yen">650円 / 900円 / 460円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">8 → 3</td><td class="pay-yen">8,870円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 6 - 8</td><td class="pay-yen">3,840円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">8 → 3 → 6</td><td class="pay-yen">42,350円</td></tr>
             </tbody>
           </table>
         </div>
@@ -2190,7 +2190,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">4</td><td class="pay-yen">560円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">4 / 6 / 1</td><td class="pay-yen">180円 / 180円 / 310円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">4 - 6</td><td class="pay-yen">1,030円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">4 - 6 / 1 - 4 / 1 - 6</td><td class="pay-yen">480円 / 1,530円 / 770円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">4 → 6</td><td class="pay-yen">2,710円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 4 - 6</td><td class="pay-yen">2,580円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">4 → 6 → 1</td><td class="pay-yen">14,230円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">4</td><td class="pay-yen">560円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">4 / 6 / 1</td><td class="pay-yen">180円 / 180円 / 310円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">4 - 6</td><td class="pay-yen">1,030円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">4 - 6 / 1 - 4 / 1 - 6</td><td class="pay-yen">480円 / 1,530円 / 770円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">4 → 6</td><td class="pay-yen">2,710円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 4 - 6</td><td class="pay-yen">2,580円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">4 → 6 → 1</td><td class="pay-yen">14,230円</td></tr>
             </tbody>
           </table>
         </div>
@@ -2346,7 +2346,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">4,160円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 12 / 4</td><td class="pay-yen">630円 / 140円 / 230円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 12</td><td class="pay-yen">3,910円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 12 / 4 - 7 / 4 - 12</td><td class="pay-yen">1,710円 / 5,920円 / 500円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 12</td><td class="pay-yen">12,910円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 7 - 12</td><td class="pay-yen">15,440円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 12 → 4</td><td class="pay-yen">176,070円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">4,160円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 12 / 4</td><td class="pay-yen">630円 / 140円 / 230円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 12</td><td class="pay-yen">3,910円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 12 / 4 - 7 / 4 - 12</td><td class="pay-yen">1,710円 / 5,920円 / 500円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 12</td><td class="pay-yen">12,910円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 7 - 12</td><td class="pay-yen">15,440円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 12 → 4</td><td class="pay-yen">176,070円</td></tr>
             </tbody>
           </table>
         </div>
@@ -2593,7 +2593,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">9</td><td class="pay-yen">100円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">9 / 3 / 10</td><td class="pay-yen">100円 / 380円 / 270円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 9</td><td class="pay-yen">1,280円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 9 / 9 - 10 / 3 - 10</td><td class="pay-yen">420円 / 210円 / 1,330円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">9 → 3</td><td class="pay-yen">1,540円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 9 - 10</td><td class="pay-yen">1,520円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">9 → 3 → 10</td><td class="pay-yen">5,730円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">9</td><td class="pay-yen">100円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">9 / 3 / 10</td><td class="pay-yen">100円 / 380円 / 270円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 9</td><td class="pay-yen">1,280円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 9 / 9 - 10 / 3 - 10</td><td class="pay-yen">420円 / 210円 / 1,330円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">9 → 3</td><td class="pay-yen">1,540円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 9 - 10</td><td class="pay-yen">1,520円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">9 → 3 → 10</td><td class="pay-yen">5,730円</td></tr>
             </tbody>
           </table>
         </div>
@@ -2729,7 +2729,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">2</td><td class="pay-yen">270円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">2 / 7</td><td class="pay-yen">140円 / 350円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">2 - 7</td><td class="pay-yen">1,500円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">2 - 7 / 2 - 5 / 5 - 7</td><td class="pay-yen">240円 / 200円 / 500円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">2 → 7</td><td class="pay-yen">2,370円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 5 - 7</td><td class="pay-yen">1,270円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">2 → 7 → 5</td><td class="pay-yen">6,310円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">2</td><td class="pay-yen">270円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">2 / 7</td><td class="pay-yen">140円 / 350円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">2 - 7</td><td class="pay-yen">1,500円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">2 - 7 / 2 - 5 / 5 - 7</td><td class="pay-yen">240円 / 200円 / 500円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">2 → 7</td><td class="pay-yen">2,370円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 5 - 7</td><td class="pay-yen">1,270円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">2 → 7 → 5</td><td class="pay-yen">6,310円</td></tr>
             </tbody>
           </table>
         </div>
@@ -2875,7 +2875,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">330円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 9 / 8</td><td class="pay-yen">100円 / 150円 / 100円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 9</td><td class="pay-yen">2,640円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 9 / 1 - 8 / 8 - 9</td><td class="pay-yen">270円 / 110円 / 250円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 9</td><td class="pay-yen">3,830円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 8 - 9</td><td class="pay-yen">330円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 9 → 8</td><td class="pay-yen">6,360円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">330円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 9 / 8</td><td class="pay-yen">100円 / 150円 / 100円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 9</td><td class="pay-yen">2,640円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 9 / 1 - 8 / 8 - 9</td><td class="pay-yen">270円 / 110円 / 250円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 9</td><td class="pay-yen">3,830円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 8 - 9</td><td class="pay-yen">330円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 9 → 8</td><td class="pay-yen">6,360円</td></tr>
             </tbody>
           </table>
         </div>
@@ -3021,7 +3021,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">9</td><td class="pay-yen">400円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">9 / 11 / 10</td><td class="pay-yen">160円 / 200円 / 690円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">9 - 11</td><td class="pay-yen">900円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">9 - 11 / 9 - 10 / 10 - 11</td><td class="pay-yen">430円 / 2,360円 / 2,010円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">9 → 11</td><td class="pay-yen">1,670円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">9 - 10 - 11</td><td class="pay-yen">13,020円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">9 → 11 → 10</td><td class="pay-yen">47,460円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">9</td><td class="pay-yen">400円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">9 / 11 / 10</td><td class="pay-yen">160円 / 200円 / 690円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">9 - 11</td><td class="pay-yen">900円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">9 - 11 / 9 - 10 / 10 - 11</td><td class="pay-yen">430円 / 2,360円 / 2,010円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">9 → 11</td><td class="pay-yen">1,670円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">9 - 10 - 11</td><td class="pay-yen">13,020円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">9 → 11 → 10</td><td class="pay-yen">47,460円</td></tr>
             </tbody>
           </table>
         </div>
@@ -3177,7 +3177,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">170円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 8 / 4</td><td class="pay-yen">100円 / 130円 / 150円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">8 - 10</td><td class="pay-yen">270円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">8 - 10 / 4 - 10 / 4 - 8</td><td class="pay-yen">170円 / 220円 / 410円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 8</td><td class="pay-yen">470円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 8 - 10</td><td class="pay-yen">490円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 8 → 4</td><td class="pay-yen">1,280円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">170円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 8 / 4</td><td class="pay-yen">100円 / 130円 / 150円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">8 - 10</td><td class="pay-yen">270円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">8 - 10 / 4 - 10 / 4 - 8</td><td class="pay-yen">170円 / 220円 / 410円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 8</td><td class="pay-yen">470円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 8 - 10</td><td class="pay-yen">490円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 8 → 4</td><td class="pay-yen">1,280円</td></tr>
             </tbody>
           </table>
         </div>
@@ -3323,7 +3323,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">1,680円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 7 / 9</td><td class="pay-yen">260円 / 120円 / 190円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 10</td><td class="pay-yen">2,130円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 10 / 9 - 10 / 7 - 9</td><td class="pay-yen">690円 / 810円 / 460円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 7</td><td class="pay-yen">6,740円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">7 - 9 - 10</td><td class="pay-yen">3,250円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 7 → 9</td><td class="pay-yen">22,530円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">1,680円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 7 / 9</td><td class="pay-yen">260円 / 120円 / 190円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 10</td><td class="pay-yen">2,130円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 10 / 9 - 10 / 7 - 9</td><td class="pay-yen">690円 / 810円 / 460円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 7</td><td class="pay-yen">6,740円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">7 - 9 - 10</td><td class="pay-yen">3,250円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 7 → 9</td><td class="pay-yen">22,530円</td></tr>
             </tbody>
           </table>
         </div>
@@ -3469,7 +3469,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">200円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 1 / 9</td><td class="pay-yen">100円 / 120円 / 130円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 7</td><td class="pay-yen">380円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 7 / 7 - 9 / 1 - 9</td><td class="pay-yen">170円 / 190円 / 350円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 1</td><td class="pay-yen">590円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 7 - 9</td><td class="pay-yen">450円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 1 → 9</td><td class="pay-yen">1,960円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">200円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 1 / 9</td><td class="pay-yen">100円 / 120円 / 130円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 7</td><td class="pay-yen">380円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 7 / 7 - 9 / 1 - 9</td><td class="pay-yen">170円 / 190円 / 350円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 1</td><td class="pay-yen">590円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 7 - 9</td><td class="pay-yen">450円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 1 → 9</td><td class="pay-yen">1,960円</td></tr>
             </tbody>
           </table>
         </div>
@@ -3605,7 +3605,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">820円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 6 / 1</td><td class="pay-yen">220円 / 170円 / 130円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 7</td><td class="pay-yen">2,390円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 7 / 1 - 7 / 1 - 6</td><td class="pay-yen">500円 / 590円 / 260円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 6</td><td class="pay-yen">3,800円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 6 - 7</td><td class="pay-yen">1,630円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 6 → 1</td><td class="pay-yen">11,860円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">820円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 6 / 1</td><td class="pay-yen">220円 / 170円 / 130円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 7</td><td class="pay-yen">2,390円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 7 / 1 - 7 / 1 - 6</td><td class="pay-yen">500円 / 590円 / 260円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 6</td><td class="pay-yen">3,800円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 6 - 7</td><td class="pay-yen">1,630円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 6 → 1</td><td class="pay-yen">11,860円</td></tr>
             </tbody>
           </table>
         </div>
@@ -3751,7 +3751,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">9,150円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 5 / 8</td><td class="pay-yen">510円 / 120円 / 160円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 6</td><td class="pay-yen">6,880円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 6 / 6 - 8 / 5 - 8</td><td class="pay-yen">1,400円 / 1,650円 / 270円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 5</td><td class="pay-yen">20,890円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 6 - 8</td><td class="pay-yen">4,690円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 5 → 8</td><td class="pay-yen">93,320円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">9,150円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 5 / 8</td><td class="pay-yen">510円 / 120円 / 160円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 6</td><td class="pay-yen">6,880円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 6 / 6 - 8 / 5 - 8</td><td class="pay-yen">1,400円 / 1,650円 / 270円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 5</td><td class="pay-yen">20,890円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 6 - 8</td><td class="pay-yen">4,690円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 5 → 8</td><td class="pay-yen">93,320円</td></tr>
             </tbody>
           </table>
         </div>
@@ -3897,7 +3897,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">8</td><td class="pay-yen">2,680円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">8 / 6 / 10</td><td class="pay-yen">150円 / 150円 / 100円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 8</td><td class="pay-yen">7,000円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 8 / 8 - 10 / 6 - 10</td><td class="pay-yen">560円 / 220円 / 180円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">8 → 6</td><td class="pay-yen">22,410円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 8 - 10</td><td class="pay-yen">580円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">8 → 6 → 10</td><td class="pay-yen">28,870円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">8</td><td class="pay-yen">2,680円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">8 / 6 / 10</td><td class="pay-yen">150円 / 150円 / 100円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 8</td><td class="pay-yen">7,000円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 8 / 8 - 10 / 6 - 10</td><td class="pay-yen">560円 / 220円 / 180円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">8 → 6</td><td class="pay-yen">22,410円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 8 - 10</td><td class="pay-yen">580円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">8 → 6 → 10</td><td class="pay-yen">28,870円</td></tr>
             </tbody>
           </table>
         </div>
@@ -4043,7 +4043,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">980円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 11 / 10</td><td class="pay-yen">230円 / 120円 / 170円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 11</td><td class="pay-yen">1,060円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 11 / 6 - 10 / 10 - 11</td><td class="pay-yen">330円 / 690円 / 280円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 11</td><td class="pay-yen">3,270円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 10 - 11</td><td class="pay-yen">1,740円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 11 → 10</td><td class="pay-yen">14,020円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">980円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 11 / 10</td><td class="pay-yen">230円 / 120円 / 170円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 11</td><td class="pay-yen">1,060円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 11 / 6 - 10 / 10 - 11</td><td class="pay-yen">330円 / 690円 / 280円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 11</td><td class="pay-yen">3,270円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 10 - 11</td><td class="pay-yen">1,740円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 11 → 10</td><td class="pay-yen">14,020円</td></tr>
             </tbody>
           </table>
         </div>
@@ -4199,7 +4199,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">3,480円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 9 / 8</td><td class="pay-yen">580円 / 340円 / 130円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 9</td><td class="pay-yen">14,570円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 9 / 5 - 8 / 8 - 9</td><td class="pay-yen">3,580円 / 1,030円 / 680円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 9</td><td class="pay-yen">41,720円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 8 - 9</td><td class="pay-yen">10,360円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 9 → 8</td><td class="pay-yen">104,840円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">3,480円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 9 / 8</td><td class="pay-yen">580円 / 340円 / 130円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 9</td><td class="pay-yen">14,570円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 9 / 5 - 8 / 8 - 9</td><td class="pay-yen">3,580円 / 1,030円 / 680円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 9</td><td class="pay-yen">41,720円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 8 - 9</td><td class="pay-yen">10,360円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 9 → 8</td><td class="pay-yen">104,840円</td></tr>
             </tbody>
           </table>
         </div>
@@ -4446,7 +4446,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">400円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 8 / 6</td><td class="pay-yen">150円 / 170円 / 140円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 8</td><td class="pay-yen">930円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 8 / 6 - 7 / 6 - 8</td><td class="pay-yen">350円 / 300円 / 300円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 8</td><td class="pay-yen">1,670円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 7 - 8</td><td class="pay-yen">1,280円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 8 → 6</td><td class="pay-yen">5,530円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">400円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 8 / 6</td><td class="pay-yen">150円 / 170円 / 140円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 8</td><td class="pay-yen">930円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 8 / 6 - 7 / 6 - 8</td><td class="pay-yen">350円 / 300円 / 300円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 8</td><td class="pay-yen">1,670円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 7 - 8</td><td class="pay-yen">1,280円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 8 → 6</td><td class="pay-yen">5,530円</td></tr>
             </tbody>
           </table>
         </div>
@@ -4592,7 +4592,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">420円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 2</td><td class="pay-yen">160円 / 130円 / 300円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">340円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 2 - 5 / 2 - 3</td><td class="pay-yen">220円 / 770円 / 770円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">1,060円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 3 - 5</td><td class="pay-yen">1,470円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 2</td><td class="pay-yen">6,150円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">420円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 2</td><td class="pay-yen">160円 / 130円 / 300円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">340円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 2 - 5 / 2 - 3</td><td class="pay-yen">220円 / 770円 / 770円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">1,060円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 3 - 5</td><td class="pay-yen">1,470円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 2</td><td class="pay-yen">6,150円</td></tr>
             </tbody>
           </table>
         </div>
@@ -4738,7 +4738,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">9</td><td class="pay-yen">270円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">9 / 8 / 3</td><td class="pay-yen">120円 / 110円 / 200円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">8 - 9</td><td class="pay-yen">420円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">8 - 9 / 3 - 9 / 3 - 8</td><td class="pay-yen">190円 / 290円 / 250円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">9 → 8</td><td class="pay-yen">930円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 8 - 9</td><td class="pay-yen">950円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">9 → 8 → 3</td><td class="pay-yen">4,040円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">9</td><td class="pay-yen">270円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">9 / 8 / 3</td><td class="pay-yen">120円 / 110円 / 200円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">8 - 9</td><td class="pay-yen">420円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">8 - 9 / 3 - 9 / 3 - 8</td><td class="pay-yen">190円 / 290円 / 250円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">9 → 8</td><td class="pay-yen">930円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 8 - 9</td><td class="pay-yen">950円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">9 → 8 → 3</td><td class="pay-yen">4,040円</td></tr>
             </tbody>
           </table>
         </div>
@@ -4884,7 +4884,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">220円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 4 / 3</td><td class="pay-yen">100円 / 160円 / 300円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">4 - 10</td><td class="pay-yen">580円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">4 - 10 / 3 - 10 / 3 - 4</td><td class="pay-yen">410円 / 690円 / 1,040円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 4</td><td class="pay-yen">730円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 4 - 10</td><td class="pay-yen">2,490円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 4 → 3</td><td class="pay-yen">9,650円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">220円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 4 / 3</td><td class="pay-yen">100円 / 160円 / 300円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">4 - 10</td><td class="pay-yen">580円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">4 - 10 / 3 - 10 / 3 - 4</td><td class="pay-yen">410円 / 690円 / 1,040円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 4</td><td class="pay-yen">730円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 4 - 10</td><td class="pay-yen">2,490円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 4 → 3</td><td class="pay-yen">9,650円</td></tr>
             </tbody>
           </table>
         </div>
@@ -5030,7 +5030,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">140円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 9 / 11</td><td class="pay-yen">100円 / 340円 / 130円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 9</td><td class="pay-yen">1,180円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 9 / 6 - 11 / 9 - 11</td><td class="pay-yen">700円 / 220円 / 1,380円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 9</td><td class="pay-yen">1,380円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 9 - 11</td><td class="pay-yen">1,490円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 9 → 11</td><td class="pay-yen">6,560円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">140円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 9 / 11</td><td class="pay-yen">100円 / 340円 / 130円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 9</td><td class="pay-yen">1,180円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 9 / 6 - 11 / 9 - 11</td><td class="pay-yen">700円 / 220円 / 1,380円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 9</td><td class="pay-yen">1,380円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 9 - 11</td><td class="pay-yen">1,490円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 9 → 11</td><td class="pay-yen">6,560円</td></tr>
             </tbody>
           </table>
         </div>
@@ -5176,7 +5176,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">2</td><td class="pay-yen">270円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">2 / 6 / 7</td><td class="pay-yen">130円 / 100円 / 190円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">2 - 6</td><td class="pay-yen">200円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">2 - 6 / 2 - 7 / 6 - 7</td><td class="pay-yen">130円 / 410円 / 410円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">2 → 6</td><td class="pay-yen">460円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 6 - 7</td><td class="pay-yen">580円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">2 → 6 → 7</td><td class="pay-yen">1,940円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">2</td><td class="pay-yen">270円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">2 / 6 / 7</td><td class="pay-yen">130円 / 100円 / 190円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">2 - 6</td><td class="pay-yen">200円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">2 - 6 / 2 - 7 / 6 - 7</td><td class="pay-yen">130円 / 410円 / 410円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">2 → 6</td><td class="pay-yen">460円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 6 - 7</td><td class="pay-yen">580円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">2 → 6 → 7</td><td class="pay-yen">1,940円</td></tr>
             </tbody>
           </table>
         </div>
@@ -5332,7 +5332,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">620円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 2 / 8</td><td class="pay-yen">180円 / 360円 / 210円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 2</td><td class="pay-yen">4,350円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 2 / 1 - 8 / 2 - 8</td><td class="pay-yen">1,130円 / 490円 / 1,010円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 2</td><td class="pay-yen">7,290円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 2 - 8</td><td class="pay-yen">4,390円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 2 → 8</td><td class="pay-yen">29,930円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">1</td><td class="pay-yen">620円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">1 / 2 / 8</td><td class="pay-yen">180円 / 360円 / 210円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 2</td><td class="pay-yen">4,350円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 2 / 1 - 8 / 2 - 8</td><td class="pay-yen">1,130円 / 490円 / 1,010円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">1 → 2</td><td class="pay-yen">7,290円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 2 - 8</td><td class="pay-yen">4,390円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">1 → 2 → 8</td><td class="pay-yen">29,930円</td></tr>
             </tbody>
           </table>
         </div>
@@ -5478,7 +5478,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">2,240円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 4 / 5</td><td class="pay-yen">620円 / 140円 / 240円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">4 - 6</td><td class="pay-yen">2,680円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">4 - 6 / 5 - 6 / 4 - 5</td><td class="pay-yen">1,090円 / 3,810円 / 480円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 4</td><td class="pay-yen">7,170円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 5 - 6</td><td class="pay-yen">8,540円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 4 → 5</td><td class="pay-yen">50,310円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">2,240円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 4 / 5</td><td class="pay-yen">620円 / 140円 / 240円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">4 - 6</td><td class="pay-yen">2,680円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">4 - 6 / 5 - 6 / 4 - 5</td><td class="pay-yen">1,090円 / 3,810円 / 480円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 4</td><td class="pay-yen">7,170円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 5 - 6</td><td class="pay-yen">8,540円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 4 → 5</td><td class="pay-yen">50,310円</td></tr>
             </tbody>
           </table>
         </div>
@@ -5624,7 +5624,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">120円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 8 / 7</td><td class="pay-yen">110円 / 210円 / 660円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 8</td><td class="pay-yen">680円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 8 / 5 - 7 / 7 - 8</td><td class="pay-yen">250円 / 790円 / 7,960円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 8</td><td class="pay-yen">780円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 7 - 8</td><td class="pay-yen">9,480円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 8 → 7</td><td class="pay-yen">22,380円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">120円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 8 / 7</td><td class="pay-yen">110円 / 210円 / 660円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 8</td><td class="pay-yen">680円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 8 / 5 - 7 / 7 - 8</td><td class="pay-yen">250円 / 790円 / 7,960円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 8</td><td class="pay-yen">780円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 7 - 8</td><td class="pay-yen">9,480円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 8 → 7</td><td class="pay-yen">22,380円</td></tr>
             </tbody>
           </table>
         </div>
@@ -5770,7 +5770,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">12</td><td class="pay-yen">170円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">12 / 10 / 6</td><td class="pay-yen">130円 / 490円 / 250円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">10 - 12</td><td class="pay-yen">1,870円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">10 - 12 / 6 - 12 / 6 - 10</td><td class="pay-yen">710円 / 400円 / 1,900円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">12 → 10</td><td class="pay-yen">2,240円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 10 - 12</td><td class="pay-yen">3,970円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">12 → 10 → 6</td><td class="pay-yen">11,440円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">12</td><td class="pay-yen">170円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">12 / 10 / 6</td><td class="pay-yen">130円 / 490円 / 250円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">10 - 12</td><td class="pay-yen">1,870円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">10 - 12 / 6 - 12 / 6 - 10</td><td class="pay-yen">710円 / 400円 / 1,900円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">12 → 10</td><td class="pay-yen">2,240円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">6 - 10 - 12</td><td class="pay-yen">3,970円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">12 → 10 → 6</td><td class="pay-yen">11,440円</td></tr>
             </tbody>
           </table>
         </div>
@@ -5926,7 +5926,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">190円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 1 / 5</td><td class="pay-yen">120円 / 220円 / 2,650円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 6</td><td class="pay-yen">830円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 6 / 5 - 6 / 1 - 5</td><td class="pay-yen">350円 / 4,580円 / 11,730円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 1</td><td class="pay-yen">1,230円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 5 - 6</td><td class="pay-yen">25,620円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 1 → 5</td><td class="pay-yen">68,730円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">190円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 1 / 5</td><td class="pay-yen">120円 / 220円 / 2,650円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 6</td><td class="pay-yen">830円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 6 / 5 - 6 / 1 - 5</td><td class="pay-yen">350円 / 4,580円 / 11,730円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 1</td><td class="pay-yen">1,230円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 5 - 6</td><td class="pay-yen">25,620円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 1 → 5</td><td class="pay-yen">68,730円</td></tr>
             </tbody>
           </table>
         </div>
@@ -6082,7 +6082,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">8</td><td class="pay-yen">460円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">8 / 9 / 7</td><td class="pay-yen">160円 / 110円 / 230円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">8 - 9</td><td class="pay-yen">510円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">8 - 9 / 7 - 8 / 7 - 9</td><td class="pay-yen">250円 / 690円 / 390円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">8 → 9</td><td class="pay-yen">1,190円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">7 - 8 - 9</td><td class="pay-yen">1,540円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">8 → 9 → 7</td><td class="pay-yen">7,950円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">8</td><td class="pay-yen">460円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">8 / 9 / 7</td><td class="pay-yen">160円 / 110円 / 230円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">8 - 9</td><td class="pay-yen">510円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">8 - 9 / 7 - 8 / 7 - 9</td><td class="pay-yen">250円 / 690円 / 390円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">8 → 9</td><td class="pay-yen">1,190円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">7 - 8 - 9</td><td class="pay-yen">1,540円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">8 → 9 → 7</td><td class="pay-yen">7,950円</td></tr>
             </tbody>
           </table>
         </div>
@@ -6339,7 +6339,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">150円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 12 / 9</td><td class="pay-yen">100円 / 150円 / 310円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 12</td><td class="pay-yen">390円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 12 / 5 - 9 / 9 - 12</td><td class="pay-yen">200円 / 580円 / 1,370円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 12</td><td class="pay-yen">570円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 9 - 12</td><td class="pay-yen">2,590円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 12 → 9</td><td class="pay-yen">6,500円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">150円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 12 / 9</td><td class="pay-yen">100円 / 150円 / 310円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 12</td><td class="pay-yen">390円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 12 / 5 - 9 / 9 - 12</td><td class="pay-yen">200円 / 580円 / 1,370円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 12</td><td class="pay-yen">570円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">5 - 9 - 12</td><td class="pay-yen">2,590円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 12 → 9</td><td class="pay-yen">6,500円</td></tr>
             </tbody>
           </table>
         </div>
@@ -6485,7 +6485,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">200円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 8 / 2</td><td class="pay-yen">100円 / 110円 / 120円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 8</td><td class="pay-yen">370円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 8 / 2 - 7 / 2 - 8</td><td class="pay-yen">160円 / 190円 / 230円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 8</td><td class="pay-yen">680円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 7 - 8</td><td class="pay-yen">460円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 8 → 2</td><td class="pay-yen">1,830円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">200円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 8 / 2</td><td class="pay-yen">100円 / 110円 / 120円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 8</td><td class="pay-yen">370円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 8 / 2 - 7 / 2 - 8</td><td class="pay-yen">160円 / 190円 / 230円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 8</td><td class="pay-yen">680円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 7 - 8</td><td class="pay-yen">460円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 8 → 2</td><td class="pay-yen">1,830円</td></tr>
             </tbody>
           </table>
         </div>
@@ -6641,7 +6641,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">180円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 11 / 7</td><td class="pay-yen">110円 / 110円 / 270円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">10 - 11</td><td class="pay-yen">370円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">10 - 11 / 7 - 10 / 7 - 11</td><td class="pay-yen">220円 / 600円 / 660円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 11</td><td class="pay-yen">580円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">7 - 10 - 11</td><td class="pay-yen">1,760円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 11 → 7</td><td class="pay-yen">5,790円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">10</td><td class="pay-yen">180円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">10 / 11 / 7</td><td class="pay-yen">110円 / 110円 / 270円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">10 - 11</td><td class="pay-yen">370円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">10 - 11 / 7 - 10 / 7 - 11</td><td class="pay-yen">220円 / 600円 / 660円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">10 → 11</td><td class="pay-yen">580円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">7 - 10 - 11</td><td class="pay-yen">1,760円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">10 → 11 → 7</td><td class="pay-yen">5,790円</td></tr>
             </tbody>
           </table>
         </div>
@@ -6797,7 +6797,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">940円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 2</td><td class="pay-yen">230円 / 220円 / 2,310円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">3,100円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 2 - 5 / 2 - 3</td><td class="pay-yen">930円 / 8,120円 / 6,800円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">6,840円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 3 - 5</td><td class="pay-yen">64,690円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 2</td><td class="pay-yen">331,130円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">940円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 2</td><td class="pay-yen">230円 / 220円 / 2,310円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">3,100円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 2 - 5 / 2 - 3</td><td class="pay-yen">930円 / 8,120円 / 6,800円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">6,840円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 3 - 5</td><td class="pay-yen">64,690円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 2</td><td class="pay-yen">331,130円</td></tr>
             </tbody>
           </table>
         </div>
@@ -6943,7 +6943,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">340円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 8 / 2</td><td class="pay-yen">160円 / 180円 / 390円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 8</td><td class="pay-yen">740円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 8 / 2 - 6 / 2 - 8</td><td class="pay-yen">320円 / 1,020円 / 1,240円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 8</td><td class="pay-yen">1,500円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 6 - 8</td><td class="pay-yen">4,650円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 8 → 2</td><td class="pay-yen">15,380円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">6</td><td class="pay-yen">340円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">6 / 8 / 2</td><td class="pay-yen">160円 / 180円 / 390円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">6 - 8</td><td class="pay-yen">740円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">6 - 8 / 2 - 6 / 2 - 8</td><td class="pay-yen">320円 / 1,020円 / 1,240円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">6 → 8</td><td class="pay-yen">1,500円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 6 - 8</td><td class="pay-yen">4,650円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">6 → 8 → 2</td><td class="pay-yen">15,380円</td></tr>
             </tbody>
           </table>
         </div>
@@ -7089,7 +7089,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">3</td><td class="pay-yen">210円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">3 / 6 / 1</td><td class="pay-yen">120円 / 220円 / 390円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 6</td><td class="pay-yen">1,890円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 6 / 1 - 3 / 1 - 6</td><td class="pay-yen">480円 / 960円 / 2,470円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">3 → 6</td><td class="pay-yen">2,540円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 3 - 6</td><td class="pay-yen">7,920円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">3 → 6 → 1</td><td class="pay-yen">25,260円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">3</td><td class="pay-yen">210円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">3 / 6 / 1</td><td class="pay-yen">120円 / 220円 / 390円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 6</td><td class="pay-yen">1,890円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 6 / 1 - 3 / 1 - 6</td><td class="pay-yen">480円 / 960円 / 2,470円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">3 → 6</td><td class="pay-yen">2,540円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 3 - 6</td><td class="pay-yen">7,920円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">3 → 6 → 1</td><td class="pay-yen">25,260円</td></tr>
             </tbody>
           </table>
         </div>
@@ -7245,7 +7245,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">290円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 1 / 10</td><td class="pay-yen">210円 / 560円 / 300円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 5</td><td class="pay-yen">2,380円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 5 / 5 - 10 / 1 - 10</td><td class="pay-yen">900円 / 550円 / 1,960円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 1</td><td class="pay-yen">3,560円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 5 - 10</td><td class="pay-yen">6,020円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 1 → 10</td><td class="pay-yen">26,640円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">290円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 1 / 10</td><td class="pay-yen">210円 / 560円 / 300円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">1 - 5</td><td class="pay-yen">2,380円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">1 - 5 / 5 - 10 / 1 - 10</td><td class="pay-yen">900円 / 550円 / 1,960円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 1</td><td class="pay-yen">3,560円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">1 - 5 - 10</td><td class="pay-yen">6,020円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 1 → 10</td><td class="pay-yen">26,640円</td></tr>
             </tbody>
           </table>
         </div>
@@ -7401,7 +7401,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">140円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 5 / 4</td><td class="pay-yen">110円 / 320円 / 150円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 7</td><td class="pay-yen">1,110円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 7 / 4 - 7 / 4 - 5</td><td class="pay-yen">460円 / 190円 / 1,070円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 5</td><td class="pay-yen">1,630円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 5 - 7</td><td class="pay-yen">1,540円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 5 → 4</td><td class="pay-yen">4,550円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">7</td><td class="pay-yen">140円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">7 / 5 / 4</td><td class="pay-yen">110円 / 320円 / 150円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">5 - 7</td><td class="pay-yen">1,110円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">5 - 7 / 4 - 7 / 4 - 5</td><td class="pay-yen">460円 / 190円 / 1,070円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">7 → 5</td><td class="pay-yen">1,630円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 5 - 7</td><td class="pay-yen">1,540円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">7 → 5 → 4</td><td class="pay-yen">4,550円</td></tr>
             </tbody>
           </table>
         </div>
@@ -7557,7 +7557,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">12</td><td class="pay-yen">470円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">12 / 3 / 2</td><td class="pay-yen">210円 / 500円 / 490円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 12</td><td class="pay-yen">5,230円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 12 / 2 - 12 / 2 - 3</td><td class="pay-yen">1,580円 / 1,060円 / 3,440円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">12 → 3</td><td class="pay-yen">7,580円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 3 - 12</td><td class="pay-yen">13,320円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">12 → 3 → 2</td><td class="pay-yen">61,710円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">12</td><td class="pay-yen">470円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">12 / 3 / 2</td><td class="pay-yen">210円 / 500円 / 490円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 12</td><td class="pay-yen">5,230円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 12 / 2 - 12 / 2 - 3</td><td class="pay-yen">1,580円 / 1,060円 / 3,440円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">12 → 3</td><td class="pay-yen">7,580円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 3 - 12</td><td class="pay-yen">13,320円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">12 → 3 → 2</td><td class="pay-yen">61,710円</td></tr>
             </tbody>
           </table>
         </div>
@@ -7713,7 +7713,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">11</td><td class="pay-yen">290円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">11 / 4 / 2</td><td class="pay-yen">140円 / 140円 / 240円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">4 - 11</td><td class="pay-yen">850円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">4 - 11 / 2 - 11 / 2 - 4</td><td class="pay-yen">350円 / 730円 / 440円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">11 → 4</td><td class="pay-yen">1,320円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 4 - 11</td><td class="pay-yen">1,930円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">11 → 4 → 2</td><td class="pay-yen">8,450円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">11</td><td class="pay-yen">290円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">11 / 4 / 2</td><td class="pay-yen">140円 / 140円 / 240円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">4 - 11</td><td class="pay-yen">850円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">4 - 11 / 2 - 11 / 2 - 4</td><td class="pay-yen">350円 / 730円 / 440円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">11 → 4</td><td class="pay-yen">1,320円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">2 - 4 - 11</td><td class="pay-yen">1,930円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">11 → 4 → 2</td><td class="pay-yen">8,450円</td></tr>
             </tbody>
           </table>
         </div>
@@ -7869,7 +7869,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">13</td><td class="pay-yen">290円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">13 / 7 / 4</td><td class="pay-yen">140円 / 200円 / 390円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 13</td><td class="pay-yen">1,780円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 13 / 4 - 13 / 4 - 7</td><td class="pay-yen">730円 / 1,560円 / 2,240円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">13 → 7</td><td class="pay-yen">3,000円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 7 - 13</td><td class="pay-yen">15,530円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">13 → 7 → 4</td><td class="pay-yen">59,030円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">13</td><td class="pay-yen">290円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">13 / 7 / 4</td><td class="pay-yen">140円 / 200円 / 390円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">7 - 13</td><td class="pay-yen">1,780円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">7 - 13 / 4 - 13 / 4 - 7</td><td class="pay-yen">730円 / 1,560円 / 2,240円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">13 → 7</td><td class="pay-yen">3,000円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">4 - 7 - 13</td><td class="pay-yen">15,530円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">13 → 7 → 4</td><td class="pay-yen">59,030円</td></tr>
             </tbody>
           </table>
         </div>
@@ -8025,7 +8025,7 @@
           <div class="payout-title">💰 確定払戻金</div>
           <table class="payout-table">
             <tbody>
-              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">140円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 8</td><td class="pay-yen">120円 / 520円 / 480円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">1,890円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 5 - 8 / 3 - 8</td><td class="pay-yen">780円 / 700円 / 7,100円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">2,930円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 5 - 8</td><td class="pay-yen">12,350円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 8</td><td class="pay-yen">40,710円</td></tr>
+              <tr><th class="pay-lbl">単勝</th><td class="pay-num">5</td><td class="pay-yen">140円</td></tr><tr><th class="pay-lbl">複勝</th><td class="pay-num">5 / 3 / 8</td><td class="pay-yen">120円 / 520円 / 480円</td></tr><tr class="pay-row-umaren"><th class="pay-lbl">馬連</th><td class="pay-num">3 - 5</td><td class="pay-yen">1,890円</td></tr><tr><th class="pay-lbl">ワイド</th><td class="pay-num">3 - 5 / 5 - 8 / 3 - 8</td><td class="pay-yen">780円 / 700円 / 7,100円</td></tr><tr><th class="pay-lbl">馬単</th><td class="pay-num">5 → 3</td><td class="pay-yen">2,930円</td></tr><tr class="pay-row-3fuku"><th class="pay-lbl">3連複</th><td class="pay-num">3 - 5 - 8</td><td class="pay-yen">12,350円</td></tr><tr class="pay-row-3tan"><th class="pay-lbl">3連単</th><td class="pay-num">5 → 3 → 8</td><td class="pay-yen">40,710円</td></tr>
             </tbody>
           </table>
         </div>

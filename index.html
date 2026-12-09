@@ -7,7 +7,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>おるの地方競馬ナビ | 地方競馬全場・全レースAI予想＆確定着順速報</title>
-  <meta name="description" content="地方競馬（水沢・園田・名古屋・船橋）の本日全48レースAI予想を毎日無料公開！スピード指数に基づく印・3連単6点買い目、確定着順・払戻金をリアルタイム自動更新。">
+  <meta name="description" content="地方競馬（水沢・園田・名古屋・船橋）の本日全48レースAI予想を毎日無料公開！スピード指数に基づく印・3連単6点の参考買い目、確定着順・払戻金をリアルタイム自動更新。">
   <meta name="keywords" content="地方競馬予想,地方競馬,AI予想,スピード指数,園田競馬,名古屋競馬,門別競馬,川崎競馬,リアルタイム着順,おるの地方競馬ナビ">
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="sVI1GOg4cQMqHlO1eDTc6qngZ6FfMN494CDo5JnYznw">
@@ -21,14 +21,14 @@
   <meta property="og:url" content="https://local.keibayosou-lab.com/">
   <meta property="og:site_name" content="おるの地方競馬ナビ">
   <meta property="og:title" content="おるの地方競馬ナビ | 地方競馬全場・全レースAI予想＆確定着順速報">
-  <meta property="og:description" content="地方競馬（水沢・園田・名古屋・船橋）の本日全48レースAI予想を毎日無料公開！スピード指数に基づく印・3連単6点買い目をリアルタイム自動更新。">
+  <meta property="og:description" content="地方競馬（水沢・園田・名古屋・船橋）の本日全48レースAI予想を毎日無料公開！スピード指数に基づく印・3連単6点の参考買い目をリアルタイム自動更新。">
   <meta property="og:image" content="https://local.keibayosou-lab.com/profile.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@keiba114ne">
   <meta name="twitter:title" content="おるの地方競馬ナビ | 地方競馬全場・全レースAI予想＆確定着順速報">
-  <meta name="twitter:description" content="地方競馬の本日全レースAI予想を毎日無料公開！スピード指数に基づく印・買い目をリアルタイム自動更新。">
+  <meta name="twitter:description" content="地方競馬の本日全レースAI予想を毎日無料公開！スピード指数に基づく印・参考買い目をリアルタイム自動更新。">
   <meta name="twitter:image" content="https://local.keibayosou-lab.com/profile.png">
 
   <!-- 構造化データ (JSON-LD) -->
@@ -38,7 +38,7 @@
     "@type": "WebSite",
     "name": "おるの地方競馬ナビ",
     "url": "https://local.keibayosou-lab.com/",
-    "description": "地方競馬の本日全レースAI予想を毎日無料公開！スピード指数に基づく印・買い目・確定着順・払戻金をリアルタイム自動更新。",
+    "description": "地方競馬の本日全レースAI予想を毎日無料公開！スピード指数に基づく印・参考買い目・確定着順・払戻金をリアルタイム自動更新。",
     "publisher": {
       "@type": "Person",
       "name": "おる",
@@ -223,6 +223,7 @@
     .k-type-umaren { background: #d97706; color: #fff; }
     .k-nums { font-weight: 700; color: #0f172a; flex: 1; min-width: 0; line-height: 1.5; }
     .k-sub { display: block; font-size: 10.5px; font-weight: 800; color: #64748b; margin-top: 2px; }
+    .kaime-note { font-size: 10px; color: #94a3b8; line-height: 1.55; margin-top: 8px; padding-top: 6px; border-top: 1px dashed #e2e8f0; }
 
     /* Result Box */
     .result-box { border-radius: 10px; padding: 12px; margin-top: 10px; }
@@ -345,7 +346,7 @@
     <div class="summary-title" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
       <div>
         <span>📊 本日のリアルタイム成績（全レース集計）</span>
-        <span style="font-size:11px; color:#64748b; font-weight:normal; margin-left:8px;">🔄 最終更新 08:49（30分毎自動更新）</span>
+        <span style="font-size:11px; color:#64748b; font-weight:normal; margin-left:8px;">🔄 最終更新 10:00（30分毎自動更新）</span>
       </div>
       <div style="display:flex; align-items:center; gap:8px;">
         <span style="font-size:11px; color:#2563eb; font-weight:700;">3連単 6点勝負</span>
@@ -392,614 +393,6 @@
   </div>
 
   
-  <!-- 過去実績・通算成績アーカイブ (Historical Results Archive) -->
-  <div class="summary-card" style="margin-top:10px;">
-    <div style="display:flex; justify-content:space-between; align-items:center; cursor:pointer;" onclick="toggleArchive()">
-      <div style="display:flex; align-items:center; gap:8px;">
-        <span style="font-size:13px; font-weight:900; color:#0f172a;">🏆 通算成績＆過去実績アーカイブ</span>
-        <span style="font-size:10px; background:#eff6ff; color:#2563eb; font-weight:900; padding:2px 8px; border-radius:10px;">全公開</span>
-      </div>
-      <span id="archive-toggle-btn" style="font-size:11px; color:#2563eb; font-weight:700;">詳細を見る ▼</span>
-    </div>
-
-    <!-- 本日の最高配当／万馬券ピックアップ -->
-    <div style="margin-top:10px; background:linear-gradient(135deg, #1e293b 0%, #334155 100%); color:#fff; border-radius:10px; padding:10px 12px; box-shadow:0 2px 8px rgba(0,0,0,0.08);">
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-        <span style="font-size:10px; font-weight:900; color:#fbbf24; background:rgba(251,191,36,0.15); padding:1px 6px; border-radius:4px;">🏅 直近の注目的中</span>
-        <span style="font-size:10px; opacity:0.8;">12/07 水沢2R</span>
-      </div>
-      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:4px; gap:6px; flex-wrap:wrap;">
-        <div style="font-size:12px; font-weight:900; min-width:0;">3連複 2-4-5 / 馬連 2-4 ダブル的中！</div>
-        <div style="font-size:17px; font-weight:900; color:#fde047; white-space:nowrap;">12,630<span style="font-size:10px; margin-left:2px;">円</span></div>
-      </div>
-      <div style="font-size:10px; opacity:0.85; margin-top:2px;">本日のレースはまだ確定前。直近2日回収率 82.5%</div>
-    </div>
-
-    <!-- 通算サマリー4分割 -->
-    <div style="margin-top:10px;">
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-        <span style="font-size:11px; font-weight:900; color:#475569;">📈 通算成績（2026.11.09〜）</span>
-        <span style="font-size:10px; color:#10b981; font-weight:700;">直近2日回収率 82.5%</span>
-      </div>
-      <div class="summary-grid">
-        <div class="sum-item">
-          <span class="sum-lbl">通算レース</span>
-          <span class="sum-val">1106 R</span>
-        </div>
-        <div class="sum-item">
-          <span class="sum-lbl">通算的中</span>
-          <span class="sum-val">569 R</span>
-        </div>
-        <div class="sum-item">
-          <span class="sum-lbl">通算的中率</span>
-          <span class="sum-val">51.4%</span>
-        </div>
-        <div class="sum-item">
-          <span class="sum-lbl">通算回収率</span>
-          <span class="sum-val">72.9%</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 折りたたみ開閉エリア -->
-    <div id="archive-expandable" style="display:none; margin-top:12px; border-top:1px dashed #e2e8f0; padding-top:10px;">
-      <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:6px;">📅 日別確定成績一覧</div>
-      <div style="overflow-x:auto;">
-        <table style="width:100%; border-collapse:collapse; min-width:320px;">
-          <thead>
-            <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1; font-size:10px; color:#64748b;">
-              <th style="padding:4px; text-align:left;">日付</th>
-              <th style="padding:4px; text-align:left;">開催場</th>
-              <th style="padding:4px; text-align:center;">的中率</th>
-              <th style="padding:4px; text-align:right;">回収率</th>
-              <th style="padding:4px; text-align:right;">収支</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">12-08 (火)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・名古屋・金沢・船橋<br><span style="color:#94a3b8;">全47R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">30/47R<br><span style="font-size:9.5px; color:#64748b;">(63.8%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">81.2%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-10,110円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 船橋2Rで3連複4-10-11(6,360円)＋馬連4-10(230円)のダブル的中（6,590円）。船橋は回収率102.6%（+390円）で黒字。トータル回収率81.2%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">12-07 (月)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・名古屋・佐賀・船橋<br><span style="color:#94a3b8;">全48R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">31/48R<br><span style="font-size:9.5px; color:#64748b;">(64.6%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">83.6%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-9,990円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 水沢2Rで3連複2-4-5(11,740円)＋馬連2-4(890円)のダブル的中（12,630円）。水沢は回収率140.3%（+5,760円）で黒字。トータル回収率83.6%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">12-06 (日)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">高知・佐賀<br><span style="color:#94a3b8;">全6R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">3/6R<br><span style="font-size:9.5px; color:#64748b;">(50.0%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">95.9%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-290円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 高知1Rで3連複1-2-5(5,690円)＋馬連1-5(190円)のダブル的中（5,880円）。高知は回収率148.3%（+2,030円）で黒字。トータル回収率95.9%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">12-05 (土)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">佐賀・高知<br><span style="color:#94a3b8;">全24R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">18/24R<br><span style="font-size:9.5px; color:#64748b;">(75.0%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">74.2%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-7,990円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 高知8Rで3連複5-8-9(1,710円)＋馬連8-9(1,120円)のダブル的中（2,830円）。トータル回収率74.2%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">12-04 (金)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">笠松・園田・大井<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">19/36R<br><span style="font-size:9.5px; color:#64748b;">(52.8%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">57.1%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-18,250円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 大井6Rで3連複3-4-9(3,690円)＋馬連4-9(610円)のダブル的中（4,300円）。トータル回収率57.1%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">12-03 (木)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">笠松・園田・大井<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">21/36R<br><span style="font-size:9.5px; color:#64748b;">(58.3%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">97.5%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-1,110円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 笠松8Rで3連複6-7-10(20,490円)の単独的中（20,490円）。笠松は回収率241.5%（+18,820円）で黒字。トータル回収率97.5%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">12-02 (水)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">笠松・園田・大井<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">22/36R<br><span style="font-size:9.5px; color:#64748b;">(61.1%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">53.5%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-20,860円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 大井11Rで3連複2-6-7(3,370円)＋馬連2-7(510円)のダブル的中（3,880円）。トータル回収率53.5%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">12-01 (火)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・金沢・大井<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">21/36R<br><span style="font-size:9.5px; color:#64748b;">(58.3%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">45.5%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-25,060円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 水沢5Rで3連複1-5-9(2,520円)の単独的中（2,520円）。トータル回収率45.5%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-30 (月)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・金沢・大井<br><span style="color:#94a3b8;">全35R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">15/35R<br><span style="font-size:9.5px; color:#64748b;">(42.9%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">49.4%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-15,950円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 水沢2Rで3連複2-6-10(2,580円)＋馬連2-6(630円)のダブル的中（3,210円）。トータル回収率49.4%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-29 (日)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・金沢・高知・佐賀<br><span style="color:#94a3b8;">全44R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">28/44R<br><span style="font-size:9.5px; color:#64748b;">(63.6%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">81.7%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-7,260円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 水沢9Rで3連複1-3-11(2,700円)＋馬連3-11(2,510円)のダブル的中（5,210円）。水沢は回収率131.9%（+3,440円）で黒字。トータル回収率81.7%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-28 (土)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">佐賀・高知<br><span style="color:#94a3b8;">全24R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">11/24R<br><span style="font-size:9.5px; color:#64748b;">(45.8%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">45.2%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-11,840円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 佐賀6Rで3連複1-4-6(1,860円)＋馬連1-4(430円)のダブル的中（2,290円）。トータル回収率45.2%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-27 (金)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">園田・浦和・名古屋<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">24/36R<br><span style="font-size:9.5px; color:#64748b;">(66.7%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">85.2%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-4,800円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 名古屋1Rで3連複4-11-12(2,910円)＋馬連4-11(2,140円)のダブル的中（5,050円）。名古屋は回収率134.8%（+3,760円）で黒字。トータル回収率85.2%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-26 (木)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">園田・浦和・金沢・名古屋<br><span style="color:#94a3b8;">全48R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">27/48R<br><span style="font-size:9.5px; color:#64748b;">(56.2%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">58.9%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-17,760円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 浦和7Rで3連複5-10-11(1,450円)＋馬連5-11(1,360円)のダブル的中（2,810円）。トータル回収率58.9%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-25 (水)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">園田・浦和・名古屋<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">16/36R<br><span style="font-size:9.5px; color:#64748b;">(44.4%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">61.7%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-12,400円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 浦和6Rで3連複2-7-10(3,790円)＋馬連7-10(210円)のダブル的中（4,000円）。トータル回収率61.7%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-24 (火)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・浦和・名古屋<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">15/36R<br><span style="font-size:9.5px; color:#64748b;">(41.7%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">75.1%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-8,070円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 名古屋7Rで馬連1-4(4,860円)の単独的中（4,860円）。水沢は回収率107.0%（+760円）で黒字。トータル回収率75.1%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-23 (月)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・金沢・佐賀<br><span style="color:#94a3b8;">全33R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">19/33R<br><span style="font-size:9.5px; color:#64748b;">(57.6%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">60.8%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-11,630円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 金沢7Rで3連複1-4-5(1,880円)＋馬連4-5(240円)のダブル的中（2,120円）。トータル回収率60.8%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-22 (日)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・佐賀・高知<br><span style="color:#94a3b8;">全32R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">18/32R<br><span style="font-size:9.5px; color:#64748b;">(56.2%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">75.7%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-7,010円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 水沢3Rで3連複3-4-8(2,200円)＋馬連3-4(890円)のダブル的中（3,090円）。水沢は回収率101.1%（+120円）で黒字。トータル回収率75.7%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-21 (土)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">高知・佐賀<br><span style="color:#94a3b8;">全23R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">17/23R<br><span style="font-size:9.5px; color:#64748b;">(73.9%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">84.3%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-3,250円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 佐賀8Rで3連複1-5-8(4,230円)の単独的中（4,230円）。トータル回収率84.3%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-20 (金)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">笠松・園田・大井<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">21/36R<br><span style="font-size:9.5px; color:#64748b;">(58.3%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">95.8%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-1,370円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 園田6Rで3連複4-8-12(3,670円)＋馬連4-12(1,650円)のダブル的中（5,320円）。笠松は回収率112.6%（+1,360円）で黒字。トータル回収率95.8%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-19 (木)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">笠松・園田・大井<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">19/36R<br><span style="font-size:9.5px; color:#64748b;">(52.8%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">90.1%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-3,210円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 大井3Rで3連複1-3-7(3,060円)＋馬連1-3(1,310円)のダブル的中（4,370円）。大井は回収率113.5%（+1,460円）で黒字。トータル回収率90.1%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-18 (水)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">笠松・園田・大井<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">14/36R<br><span style="font-size:9.5px; color:#64748b;">(38.9%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">79.3%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-6,710円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 笠松7Rで3連複2-6-10(5,080円)の単独的中（5,080円）。笠松は回収率128.9%（+3,120円）で黒字。トータル回収率79.3%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-17 (火)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・金沢・大井<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">10/36R<br><span style="font-size:9.5px; color:#64748b;">(27.8%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">34.5%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-21,220円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 金沢7Rで3連複2-5-10(1,190円)＋馬連2-5(2,380円)のダブル的中（3,570円）。トータル回収率34.5%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-16 (月)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・金沢・大井<br><span style="color:#94a3b8;">全36R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">15/36R<br><span style="font-size:9.5px; color:#64748b;">(41.7%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">63.1%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-11,960円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 金沢2Rで3連複2,460円＋馬連2,950円（5,410円）のダブル的中。金沢は回収率135.2%で唯一の黒字も、水沢29.1%・大井25.0%が響きトータル63.1%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-15 (日)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">水沢・金沢・高知・佐賀<br><span style="color:#94a3b8;">全44R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">21/44R<br><span style="font-size:9.5px; color:#64748b;">(47.7%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#10b981;">113.0%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#10b981; white-space:nowrap;">+5,160円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 金沢9Rで3連複7,930円＋馬連3,710円（11,640円）の特大ダブル的中！高知も回収率184.5%（+9,130円）と爆発し、トータル113.0%で2日連続プラス。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-14 (土)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">佐賀・高知<br><span style="color:#94a3b8;">全22R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">12/22R<br><span style="font-size:9.5px; color:#64748b;">(54.5%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#10b981;">112.4%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#10b981; white-space:nowrap;">+2,450円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 高知3Rで3連複5,550円＋馬連5,410円（10,960円）の特大ダブル的中！高知が回収率140.5%の単独黒字で、トータルも112.4%とプラス着地。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-13 (金)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">園田・名古屋・川崎・金沢<br><span style="color:#94a3b8;">全46R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">21/46R<br><span style="font-size:9.5px; color:#64748b;">(45.7%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">55.1%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-18,600円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 金沢9Rで3連複2,910円＋馬連4,020円のダブル的中（6,930円）。園田は12R中10R的中も回収率80.6%、川崎は1R的中のみで10.9%に沈み、トータル55.1%。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-12 (木)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">園田・名古屋・門別・川崎<br><span style="color:#94a3b8;">全48R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">20/48R<br><span style="font-size:9.5px; color:#64748b;">(41.7%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#10b981;">121.1%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#10b981; white-space:nowrap;">+9,110円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 川崎12Rで3連複30,310円万馬券！川崎回収率336.9%、全場トータル大幅プラス達成！
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-11 (水)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">園田・名古屋・門別・川崎<br><span style="color:#94a3b8;">全48R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">18/48R<br><span style="font-size:9.5px; color:#64748b;">(37.5%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">65.4%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-14,930円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 重賞ロジータ記念で◎○ダブル的中！門別競馬は回収率110.0%の単独黒字達成。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-10 (火)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">盛岡・名古屋・門別・金沢・川崎<br><span style="color:#94a3b8;">全54R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">19/54R<br><span style="font-size:9.5px; color:#64748b;">(35.2%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">46.8%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-25,840円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 3連複＋馬連新モデル初投入。金沢競馬が回収率100.5%黒字、門別3Rでダブル的中。
-              </td>
-            </tr>
-            
-            <tr style="border-bottom:1px solid #f1f5f9; font-size:11px;">
-              <td style="padding:6px 4px; font-weight:700; white-space:nowrap;">11-09 (月)</td>
-              <td style="padding:6px 4px; font-size:10px; color:#475569;">盛岡・名古屋・門別・金沢<br><span style="color:#94a3b8;">全48R</span></td>
-              <td style="padding:6px 4px; text-align:center; font-weight:700;">24/48R<br><span style="font-size:9.5px; color:#64748b;">(50.0%)</span></td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#1e293b;">68.0%</td>
-              <td style="padding:6px 4px; text-align:right; font-weight:900; color:#ef4444; white-space:nowrap;">-12,280円</td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8f0; background:#fcfcfc;">
-              <td colspan="5" style="padding:2px 6px 6px; font-size:10px; color:#64748b;">
-                💡 初日オープン。盛岡競馬が回収率135.8%（+3,440円）を記録！
-              </td>
-            </tr>
-            
-          </tbody>
-        </table>
-      </div>
-
-      <div style="font-size:11px; font-weight:900; color:#1e293b; margin-top:12px; margin-bottom:6px;">🎯 主な高配当・重賞的中ピックアップ</div>
-      
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">川崎12R · 3連複</span>
-                <span style="font-size:10px; color:#64748b;">11-12</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">6-7-10 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 30,310円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3万馬券特大炸裂！波乱決着を完全的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">笠松8R · 3連複</span>
-                <span style="font-size:10px; color:#64748b;">12-03</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">6-7-10 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 20,490円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複20,490円の単独的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">水沢2R · 3連複＆馬連</span>
-                <span style="font-size:10px; color:#64748b;">12-07</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">2-4-5 / 2-4 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 12,630円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複11,740円＋馬連890円のダブル的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">金沢9R · 3連複＆馬連</span>
-                <span style="font-size:10px; color:#64748b;">11-15</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">1-6-8 / 1-8 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 11,640円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複7,930円＋馬連3,710円のダブル的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">高知3R · 3連複＆馬連</span>
-                <span style="font-size:10px; color:#64748b;">11-14</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">1-2-10 / 1-2 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 10,960円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複5,550円＋馬連5,410円のダブル的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">金沢9R · 3連複＆馬連</span>
-                <span style="font-size:10px; color:#64748b;">11-13</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">2-6-9 / 6-9 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 6,930円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複2,910円＋馬連4,020円のダブル的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">高知7R · 3連複＆馬連</span>
-                <span style="font-size:10px; color:#64748b;">11-15</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">3-4-8 / 4-8 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 6,390円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複2,620円＋馬連3,770円のダブル的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">高知11R · 3連複</span>
-                <span style="font-size:10px; color:#64748b;">11-15</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">4-8-10 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 6,380円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複6,380円の単独的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">金沢2R · 3連複＆馬連</span>
-                <span style="font-size:10px; color:#64748b;">11-16</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">4-6-8 / 6-8 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 5,410円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複2,460円＋馬連2,950円のダブル的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">笠松7R · 3連複</span>
-                <span style="font-size:10px; color:#64748b;">11-18</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">2-6-10 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 5,080円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複5,080円の単独的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">笠松6R · 馬連</span>
-                <span style="font-size:10px; color:#64748b;">11-18</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">4-9 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 4,800円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">馬連4,800円の単独的中</div>
-            </div>
-            
-            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; margin-bottom:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
-                <span style="font-size:10px; font-weight:900; color:#2563eb; background:#eff6ff; padding:1px 6px; border-radius:4px;">大井9R · 3連複＆馬連</span>
-                <span style="font-size:10px; color:#64748b;">11-18</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:2px;">
-                <span style="font-size:11px; font-weight:700; color:#1e293b;">4-7-10 / 7-10 的中</span>
-                <span style="font-size:14px; font-weight:900; color:#d97706;">払戻 4,590円</span>
-              </div>
-              <div style="font-size:10px; color:#64748b; margin-top:2px;">3連複4,120円＋馬連470円のダブル的中</div>
-            </div>
-            
-    </div>
-  </div>
-        
 
   <!-- Track Navigation -->
   <div class="track-nav-container">
@@ -1232,7 +625,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -1252,6 +645,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -1354,7 +748,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -1374,6 +768,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -1486,7 +881,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -1506,6 +901,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -1618,7 +1014,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -1638,6 +1034,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -1740,7 +1137,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -1760,6 +1157,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -1862,7 +1260,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -1882,6 +1280,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -1994,7 +1393,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -2014,6 +1413,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -2126,7 +1526,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -2146,6 +1546,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -2258,7 +1659,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -2278,6 +1679,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -2390,7 +1792,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -2410,6 +1812,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -2522,7 +1925,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -2542,6 +1945,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -2654,7 +2058,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -2674,6 +2078,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -2886,7 +2291,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -2906,6 +2311,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -2998,7 +2404,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -3018,6 +2424,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -3120,7 +2527,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -3140,6 +2547,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -3242,7 +2650,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -3262,6 +2670,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -3374,7 +2783,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -3394,6 +2803,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -3496,7 +2906,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -3516,6 +2926,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -3618,7 +3029,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -3638,6 +3049,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -3730,7 +3142,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -3750,6 +3162,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -3852,7 +3265,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -3872,6 +3285,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -3974,7 +3388,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -3994,6 +3408,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -4096,7 +3511,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -4116,6 +3531,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -4228,7 +3644,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -4248,6 +3664,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -4460,7 +3877,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -4480,6 +3897,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -4582,7 +4000,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -4602,6 +4020,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -4704,7 +4123,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -4724,6 +4143,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -4826,7 +4246,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -4846,6 +4266,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -4948,7 +4369,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -4968,6 +4389,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -5070,7 +4492,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -5090,6 +4512,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -5202,7 +4625,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -5222,6 +4645,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -5324,7 +4748,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -5344,6 +4768,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -5446,7 +4871,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -5466,6 +4891,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -5568,7 +4994,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -5588,6 +5014,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -5700,7 +5127,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -5720,6 +5147,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -5832,7 +5260,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -5852,6 +5280,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -6074,7 +5503,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -6094,6 +5523,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -6196,7 +5626,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -6216,6 +5646,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -6328,7 +5759,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -6348,6 +5779,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -6460,7 +5892,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -6480,6 +5912,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -6582,7 +6015,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -6602,6 +6035,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -6704,7 +6138,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -6724,6 +6158,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -6836,7 +6271,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -6856,6 +6291,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -6968,7 +6404,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -6988,6 +6424,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -7100,7 +6537,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。堅い決着でも逆転でも拾える形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -7120,6 +6557,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -7232,7 +6670,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -7252,6 +6690,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -7364,7 +6803,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。軸の信頼度に応じて相手まで拾う形。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -7384,6 +6823,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -7496,7 +6936,7 @@
 
       <!-- 買い目ブロック -->
       <div class="kaime-box">
-        <div class="kaime-title">🎯 推奨買い目（3連単 6点）</div>
+        <div class="kaime-title">🎯 参考買い目（3連単 6点）</div>
         <div class="kaime-strategy-desc">💡 1着◎から相手2頭へ流す王道4点に、○が◎を逆転する押さえ2点を添える。波乱警戒のレースなので、3着☆までの食い込みも拾う。</div>
         <div class="kaime-tier">3連単 6点・600円（1点100円）</div>
         <div class="kaime-forms">◎→○▲→○▲☆<span class="k-slash">/</span>○→◎→▲☆</div>
@@ -7516,6 +6956,7 @@
             </span>
           </div>
         </div>
+        <div class="kaime-note">※上記はAI予想に基づく参考買い目です。馬券の購入はご自身の判断・責任でお願いいたします。</div>
       </div>
 
       <!-- 的中・収支結果ブロック & 確定着順 -->
@@ -7562,23 +7003,10 @@
       <a href="https://x.com/keiba114ne">X（Twitter）</a>
     </div>
     <p>© 2026 おるの地方競馬ナビ · 馬券の購入は20歳になってから。無理のない資金でお楽しみください。</p>
+    <p style="margin-top:6px; font-size:10px; color:#94a3b8; line-height:1.6;">※本サイトの印・参考買い目は独自AIによる参考情報であり、的中や利益を保証するものではありません。</p>
   </footer>
 
   <script>
-    // Toggle Historical Archive
-    function toggleArchive() {
-      const el = document.getElementById('archive-expandable');
-      const btn = document.getElementById('archive-toggle-btn');
-      if (!el || !btn) return;
-      if (el.style.display === 'none' || el.style.display === '') {
-        el.style.display = 'block';
-        btn.textContent = '閉じる ▲';
-      } else {
-        el.style.display = 'none';
-        btn.textContent = '詳細を見る ▼';
-      }
-    }
-
     // Track Switching
     const trackBtns = document.querySelectorAll('.track-btn');
     const trackSections = document.querySelectorAll('.track-section');

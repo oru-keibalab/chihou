@@ -331,64 +331,6 @@
     </div>
   </div>
 
-  <!-- Overall Live Summary -->
-  <div class="summary-card">
-    <div class="summary-title" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
-      <div>
-        <span>📊 本日の印の成績（全レース集計）</span>
-        <span style="font-size:11px; color:#64748b; font-weight:normal; margin-left:8px;">🔄 最終更新 08:49（30分毎自動更新）</span>
-      </div>
-      <div style="display:flex; align-items:center; gap:8px;">
-        <button onclick="location.reload(true)" style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:6px; padding:2px 8px; font-size:11px; cursor:pointer; color:#334155;">🔄 更新</button>
-      </div>
-    </div>
-
-    <!-- 総合トータル -->
-    <div style="font-size:11px; font-weight:900; color:#1e293b; margin-bottom:4px;">🏆 総合（全36レース・印の成績）</div>
-    <div class="summary-grid" style="margin-bottom:10px;">
-      <div class="sum-item">
-        <span class="sum-lbl">完了レース</span>
-        <span class="sum-val">0 / 36 R</span>
-      </div>
-      <div class="sum-item">
-        <span class="sum-lbl">◎の1着</span>
-        <span class="sum-val">0 / 0 R</span>
-      </div>
-      <div class="sum-item">
-        <span class="sum-lbl">◎連対率</span>
-        <span class="sum-val">0.0%</span>
-      </div>
-      <div class="sum-item">
-        <span class="sum-lbl">◎3着内率</span>
-        <span class="sum-val">0.0%</span>
-      </div>
-    </div>
-
-    <!-- 印の成績 -->
-    <div class="breakdown-cards-grid">
-      <div class="mini-stat-card honmei-card">
-        <div class="msc-head">
-          <span class="msc-title">🎯 ◎の成績</span>
-          <span class="msc-count">0勝 / 0R</span>
-        </div>
-        <div class="msc-body">
-          <div>連対率 <b>0.0%</b></div>
-          <div>3着内率 <b>0.0%</b></div>
-        </div>
-      </div>
-      <div class="mini-stat-card mark-card">
-        <div class="msc-head">
-          <span class="msc-title">🖊 印別の3着内</span>
-          <span class="msc-count">0 / 0R</span>
-        </div>
-        <div class="msc-body">
-          <div>◎ 0　○ 0　▲ 0</div>
-          <div>☆ 0　△ 0</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- Track Navigation -->
   <div class="track-nav-container">
     <div class="track-nav-grid" style="grid-template-columns:repeat(3, 1fr);">
@@ -422,92 +364,45 @@
         <span class="section-sub">南関・デイ · 毎朝08:30更新</span>
       </div>
 
-      
-      <!-- 会場別 印の成績 -->
-      <div class="track-stats-card">
-        <div class="track-stats-header">
-          <span class="tsh-title">🌙 川崎競馬 印の成績</span>
-          <span class="tsh-badge">全12R中 0R確定</span>
-        </div>
-        <div class="track-stats-grid">
-          <div class="ts-item">
-            <span class="ts-lbl">◎の1着</span>
-            <span class="ts-val">0 / 0</span>
-          </div>
-          <div class="ts-item">
-            <span class="ts-lbl">◎連対率</span>
-            <span class="ts-val">0.0%</span>
-          </div>
-          <div class="ts-item">
-            <span class="ts-lbl">◎3着内率</span>
-            <span class="ts-val">0.0%</span>
-          </div>
-          <div class="ts-item">
-            <span class="ts-lbl">印馬3着内</span>
-            <span class="ts-val">0 / 0R</span>
-          </div>
-        </div>
-        <div class="mark-tally">
-          <span class="tally-lbl">印別の3着内</span>
-          <span class="tally-chip tally-honmei">◎ 0</span>
-          <span class="tally-chip tally-taiko">○ 0</span>
-          <span class="tally-chip tally-tanana">▲ 0</span>
-          <span class="tally-chip tally-tokuchu">☆ 0</span>
-          <span class="tally-chip tally-osae">△ 0</span>
-        </div>
-      </div>
-
       <!-- レース選択ナビ -->
       <div class="race-nav-container">
         <div class="race-nav-scroll">
           
         <button class="race-pill active" data-race="1" data-track="kawasaki">
           <span class="pill-num">1R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="2" data-track="kawasaki">
           <span class="pill-num">2R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="3" data-track="kawasaki">
           <span class="pill-num">3R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="4" data-track="kawasaki">
           <span class="pill-num">4R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="5" data-track="kawasaki">
           <span class="pill-num">5R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="6" data-track="kawasaki">
           <span class="pill-num">6R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="7" data-track="kawasaki">
           <span class="pill-num">7R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="8" data-track="kawasaki">
           <span class="pill-num">8R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="9" data-track="kawasaki">
           <span class="pill-num">9R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="10" data-track="kawasaki">
           <span class="pill-num">10R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="11" data-track="kawasaki">
           <span class="pill-num">11R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="12" data-track="kawasaki">
           <span class="pill-num">12R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         </div>
       </div>
@@ -612,15 +507,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>11:00</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 2R Card -->
@@ -720,15 +606,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>11:30</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 3R Card -->
@@ -828,15 +705,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>12:00</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 4R Card -->
@@ -936,15 +804,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>12:35</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 5R Card -->
@@ -1044,15 +903,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>13:05</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 6R Card -->
@@ -1152,15 +1002,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>13:40</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 7R Card -->
@@ -1260,15 +1101,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>14:15</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 8R Card -->
@@ -1358,15 +1190,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>14:50</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 9R Card -->
@@ -1456,15 +1279,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>15:25</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 10R Card -->
@@ -1564,15 +1378,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>16:00</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 11R Card -->
@@ -1672,15 +1477,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>16:35</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 12R Card -->
@@ -1770,15 +1566,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>17:10</strong></span>
-          </div>
-        </div>
     </div>
     
       </div>
@@ -1789,92 +1576,45 @@
         <span class="section-sub">愛知・ナイター · 毎朝08:30更新</span>
       </div>
 
-      
-      <!-- 会場別 印の成績 -->
-      <div class="track-stats-card">
-        <div class="track-stats-header">
-          <span class="tsh-title">🏯 名古屋競馬 印の成績</span>
-          <span class="tsh-badge">全12R中 0R確定</span>
-        </div>
-        <div class="track-stats-grid">
-          <div class="ts-item">
-            <span class="ts-lbl">◎の1着</span>
-            <span class="ts-val">0 / 0</span>
-          </div>
-          <div class="ts-item">
-            <span class="ts-lbl">◎連対率</span>
-            <span class="ts-val">0.0%</span>
-          </div>
-          <div class="ts-item">
-            <span class="ts-lbl">◎3着内率</span>
-            <span class="ts-val">0.0%</span>
-          </div>
-          <div class="ts-item">
-            <span class="ts-lbl">印馬3着内</span>
-            <span class="ts-val">0 / 0R</span>
-          </div>
-        </div>
-        <div class="mark-tally">
-          <span class="tally-lbl">印別の3着内</span>
-          <span class="tally-chip tally-honmei">◎ 0</span>
-          <span class="tally-chip tally-taiko">○ 0</span>
-          <span class="tally-chip tally-tanana">▲ 0</span>
-          <span class="tally-chip tally-tokuchu">☆ 0</span>
-          <span class="tally-chip tally-osae">△ 0</span>
-        </div>
-      </div>
-
       <!-- レース選択ナビ -->
       <div class="race-nav-container">
         <div class="race-nav-scroll">
           
         <button class="race-pill active" data-race="1" data-track="nagoya">
           <span class="pill-num">1R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="2" data-track="nagoya">
           <span class="pill-num">2R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="3" data-track="nagoya">
           <span class="pill-num">3R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="4" data-track="nagoya">
           <span class="pill-num">4R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="5" data-track="nagoya">
           <span class="pill-num">5R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="6" data-track="nagoya">
           <span class="pill-num">6R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="7" data-track="nagoya">
           <span class="pill-num">7R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="8" data-track="nagoya">
           <span class="pill-num">8R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="9" data-track="nagoya">
           <span class="pill-num">9R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="10" data-track="nagoya">
           <span class="pill-num">10R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="11" data-track="nagoya">
           <span class="pill-num">11R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="12" data-track="nagoya">
           <span class="pill-num">12R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         </div>
       </div>
@@ -1969,15 +1709,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>12:15</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 2R Card -->
@@ -2077,15 +1808,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>12:55</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 3R Card -->
@@ -2185,15 +1907,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>13:30</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 4R Card -->
@@ -2283,15 +1996,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>14:05</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 5R Card -->
@@ -2381,15 +2085,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>14:40</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 6R Card -->
@@ -2489,15 +2184,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>15:15</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 7R Card -->
@@ -2587,15 +2273,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>15:50</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 8R Card -->
@@ -2685,15 +2362,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>16:25</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 9R Card -->
@@ -2783,15 +2451,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>17:00</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 10R Card -->
@@ -2891,15 +2550,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>17:35</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 11R Card -->
@@ -2979,15 +2629,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>18:05</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 12R Card -->
@@ -3077,15 +2718,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>18:40</strong></span>
-          </div>
-        </div>
     </div>
     
       </div>
@@ -3096,92 +2728,45 @@
         <span class="section-sub">高知・ナイター · 毎朝08:30更新</span>
       </div>
 
-      
-      <!-- 会場別 印の成績 -->
-      <div class="track-stats-card">
-        <div class="track-stats-header">
-          <span class="tsh-title">🐟 高知競馬 印の成績</span>
-          <span class="tsh-badge">全12R中 0R確定</span>
-        </div>
-        <div class="track-stats-grid">
-          <div class="ts-item">
-            <span class="ts-lbl">◎の1着</span>
-            <span class="ts-val">0 / 0</span>
-          </div>
-          <div class="ts-item">
-            <span class="ts-lbl">◎連対率</span>
-            <span class="ts-val">0.0%</span>
-          </div>
-          <div class="ts-item">
-            <span class="ts-lbl">◎3着内率</span>
-            <span class="ts-val">0.0%</span>
-          </div>
-          <div class="ts-item">
-            <span class="ts-lbl">印馬3着内</span>
-            <span class="ts-val">0 / 0R</span>
-          </div>
-        </div>
-        <div class="mark-tally">
-          <span class="tally-lbl">印別の3着内</span>
-          <span class="tally-chip tally-honmei">◎ 0</span>
-          <span class="tally-chip tally-taiko">○ 0</span>
-          <span class="tally-chip tally-tanana">▲ 0</span>
-          <span class="tally-chip tally-tokuchu">☆ 0</span>
-          <span class="tally-chip tally-osae">△ 0</span>
-        </div>
-      </div>
-
       <!-- レース選択ナビ -->
       <div class="race-nav-container">
         <div class="race-nav-scroll">
           
         <button class="race-pill active" data-race="1" data-track="kochi">
           <span class="pill-num">1R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="2" data-track="kochi">
           <span class="pill-num">2R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="3" data-track="kochi">
           <span class="pill-num">3R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="4" data-track="kochi">
           <span class="pill-num">4R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="5" data-track="kochi">
           <span class="pill-num">5R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="6" data-track="kochi">
           <span class="pill-num">6R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="7" data-track="kochi">
           <span class="pill-num">7R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="8" data-track="kochi">
           <span class="pill-num">8R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="9" data-track="kochi">
           <span class="pill-num">9R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="10" data-track="kochi">
           <span class="pill-num">10R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="11" data-track="kochi">
           <span class="pill-num">11R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         <button class="race-pill " data-race="12" data-track="kochi">
           <span class="pill-num">12R</span>
-          <span class="pill-badge pill-badge-waiting">未</span>
         </button>
         </div>
       </div>
@@ -3276,15 +2861,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>12:45</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 2R Card -->
@@ -3374,15 +2950,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>13:20</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 3R Card -->
@@ -3472,15 +3039,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>13:55</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 4R Card -->
@@ -3560,15 +3118,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>14:30</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 5R Card -->
@@ -3658,15 +3207,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>15:05</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 6R Card -->
@@ -3756,15 +3296,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>15:35</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 7R Card -->
@@ -3854,15 +3385,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>16:10</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 8R Card -->
@@ -3962,15 +3484,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>16:45</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 9R Card -->
@@ -4060,15 +3573,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>17:20</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 10R Card -->
@@ -4158,15 +3662,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>17:50</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 11R Card -->
@@ -4246,15 +3741,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>18:20</strong></span>
-          </div>
-        </div>
     </div>
     
     <!-- 12R Card -->
@@ -4354,15 +3840,6 @@
         </tr>
         </tbody>
       </table>
-
-      <!-- 確定着順・公式払戻 -->
-      
-        <div class="result-box result-waiting">
-          <div class="res-head">
-            <span class="res-badge-waiting">⏳ 未発走</span>
-            <span class="res-profit">発走予定 <strong>18:50</strong></span>
-          </div>
-        </div>
     </div>
     
       </div>
@@ -4446,11 +3923,6 @@
         });
       });
     });
-
-    // 3分毎の自動画面リロード（バックグラウンド監視）
-    setTimeout(() => {
-      location.reload(true);
-    }, 180000);
   </script>
 </body>
 </html>
